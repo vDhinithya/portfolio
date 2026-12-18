@@ -1,38 +1,36 @@
-
 <!DOCTYPE html>
 <html lang="en" xmlns:th="http://www.thymeleaf.org">
+
 <head>
-    <meta charset="utf-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <meta name="description"
-          content="Explore Dhinithya Verma's technical skills, education, and engineering background."/>
+        content="Explore Dhinithya Verma's technical skills, education, and engineering background." />
 
-    <meta name="author" content="Dhinithya Verma"/>
+    <meta name="author" content="Dhinithya Verma" />
 
     <title>Resume | Dhinithya Verma</title>
 
     <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="assets/images/favicon.jpg"/>
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.jpg" />
 
     <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com"/>
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
-          rel="stylesheet"/>
+        rel="stylesheet" />
 
     <!-- Bootstrap Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css"
-          rel="stylesheet"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
 
     <!-- Main CSS -->
-    <link href="assets/css/styles.css" rel="stylesheet"/>
+    <link href="assets/css/styles.css" rel="stylesheet" />
 
-    <link href="assets/css/resume.css" rel="stylesheet"/>
+    <link href="assets/css/resume.css" rel="stylesheet" />
 
     <style>
-
         /* ==========================================
            RESUME PAGE
         ========================================== */
@@ -95,17 +93,13 @@
             border-radius: 22px;
 
             background:
-                radial-gradient(
-                    ellipse at 85% 10%,
+                radial-gradient(ellipse at 85% 10%,
                     rgba(118, 82, 214, .25),
-                    transparent 45%
-                ),
-                linear-gradient(
-                    125deg,
+                    transparent 45%),
+                linear-gradient(125deg,
                     #171627 0%,
                     #28203f 56%,
-                    #3b2b63 100%
-                );
+                    #3b2b63 100%);
 
             box-shadow: 0 18px 45px rgba(23, 22, 39, .12);
         }
@@ -130,8 +124,8 @@
             border: 1px solid rgba(184, 164, 255, .17);
 
             transition: transform .25s ease,
-                        background .25s ease,
-                        border-color .25s ease;
+                background .25s ease,
+                border-color .25s ease;
         }
 
         .tech-category:hover {
@@ -222,12 +216,10 @@
             bottom: 15px;
             width: 2px;
 
-            background: linear-gradient(
-                to bottom,
-                #7652d6,
-                #d8cdef,
-                transparent
-            );
+            background: linear-gradient(to bottom,
+                    #7652d6,
+                    #d8cdef,
+                    transparent);
         }
 
         .education-item {
@@ -260,7 +252,7 @@
             box-shadow: 0 8px 25px rgba(23, 22, 39, .045);
 
             transition: transform .25s ease,
-                        box-shadow .25s ease;
+                box-shadow .25s ease;
         }
 
         .education-card:hover {
@@ -382,17 +374,13 @@
             border-radius: 20px;
 
             background:
-                radial-gradient(
-                    ellipse at 80% 15%,
+                radial-gradient(ellipse at 80% 15%,
                     rgba(118, 82, 214, .23),
-                    transparent 45%
-                ),
-                linear-gradient(
-                    125deg,
+                    transparent 45%),
+                linear-gradient(125deg,
                     #171627,
                     #28203f 60%,
-                    #3b2b63
-                );
+                    #3b2b63);
         }
 
         .resume-cta h2 {
@@ -422,7 +410,7 @@
         .resume-btn-outline {
             color: #ffffff;
             background: transparent;
-            border: 1px solid rgba(255,255,255,.6);
+            border: 1px solid rgba(255, 255, 255, .6);
             border-radius: 8px;
         }
 
@@ -479,449 +467,791 @@
         }
 
         @media (prefers-reduced-motion: reduce) {
+
             .tech-category,
             .education-card {
                 transition: none;
             }
         }
-
     </style>
 
 </head>
 
 <body class="d-flex flex-column h-100 resume-page">
 
-<main class="flex-shrink-0">
+    <main class="flex-shrink-0">
 
-    <!-- ==========================================
+        <!-- ==========================================
          NAVIGATION
     ========================================== -->
 
-    <div th:insert="menu :: menu"></div>
+        <div th:insert="menu :: menu"></div>
 
 
-    <!-- ==========================================
+        <!-- ==========================================
          RESUME HERO
     ========================================== -->
 
-    <section class="resume-hero">
+        <section class="resume-hero">
 
-        <div class="container px-4 px-lg-5">
+            <div class="container px-4 px-lg-5">
 
-            <div class="resume-eyebrow mb-3">
-                <i class="bi bi-person-workspace me-2"></i>
-                Professional Background
+                <div class="resume-eyebrow mb-3">
+                    <i class="bi bi-person-workspace me-2"></i>
+                    Professional Background
+                </div>
+
+                <h1 class="resume-title mb-3">
+                    My <span class="text-gradient">Resume.</span>
+                </h1>
+
+                <p class="resume-description mb-0">
+                    A snapshot of my technical capabilities, academic journey
+                    and the tools I use to build reliable, scalable and
+                    real-world software applications.
+                </p>
+
             </div>
 
-            <h1 class="resume-title mb-3">
-                My <span class="text-gradient">Resume.</span>
-            </h1>
-
-            <p class="resume-description mb-0">
-                A snapshot of my technical capabilities, academic journey
-                and the tools I use to build reliable, scalable and
-                real-world software applications.
-            </p>
-
-        </div>
-
-    </section>
+        </section>
 
 
-    <!-- ==========================================
+        <!-- ==========================================
          TECH ARSENAL
     ========================================== -->
 
-    <section class="container px-4 px-lg-5 mb-5">
+        <section class="container px-4 px-lg-5 mb-5">
 
-        <div class="tech-section">
+            <div class="tech-section">
 
-            <div class="mb-5">
+                <div class="mb-5">
 
-                <div class="resume-section-label mb-3">
-                    01 / Technical Capabilities
+                    <div class="resume-section-label mb-3">
+                        01 / Technical Capabilities
+                    </div>
+
+                    <h2 class="resume-section-title mb-3">
+                        My tech arsenal.
+                    </h2>
+
+                    <p class="tech-description mb-0">
+                        Technologies, frameworks and engineering tools
+                        I work with to design, develop and build
+                        production-oriented software systems.
+                    </p>
+
                 </div>
 
-                <h2 class="resume-section-title mb-3">
-                    My tech arsenal.
-                </h2>
 
-                <p class="tech-description mb-0">
-                    Technologies, frameworks and engineering tools
-                    I work with to design, develop and build
-                    production-oriented software systems.
-                </p>
+                <div class="row g-4">
+
+                    <!-- Programming Languages -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="tech-category">
+
+                            <div class="d-flex justify-content-between align-items-center">
+
+                                <div class="tech-icon">
+                                    <i class="bi bi-code-slash"></i>
+                                </div>
+
+                                <span class="tech-number">01</span>
+
+                            </div>
+
+                            <h4>Programming Languages</h4>
+
+                            <div class="tech-tags">
+                                <span class="tech-tag">Java</span>
+                                <span class="tech-tag">SQL</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">C</span>
+                                <span class="tech-tag">C++</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Backend Development -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="tech-category">
+
+                            <div class="d-flex justify-content-between align-items-center">
+
+                                <div class="tech-icon">
+                                    <i class="bi bi-server"></i>
+                                </div>
+
+                                <span class="tech-number">02</span>
+
+                            </div>
+
+                            <h4>Backend & Frameworks</h4>
+
+                            <div class="tech-tags">
+                                <span class="tech-tag">Spring Boot</span>
+                                <span class="tech-tag">Spring Security</span>
+                                <span class="tech-tag">Microservices</span>
+                                <span class="tech-tag">REST APIs</span>
+                                <span class="tech-tag">Thymeleaf</span>
+                                <span class="tech-tag">Keycloak</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Distributed Systems -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="tech-category">
+
+                            <div class="d-flex justify-content-between align-items-center">
+
+                                <div class="tech-icon">
+                                    <i class="bi bi-diagram-3"></i>
+                                </div>
+
+                                <span class="tech-number">03</span>
+
+                            </div>
+
+                            <h4>Distributed Systems</h4>
+
+                            <div class="tech-tags">
+                                <span class="tech-tag">Apache Kafka</span>
+                                <span class="tech-tag">RabbitMQ</span>
+                                <span class="tech-tag">Event-Driven Architecture</span>
+                                <span class="tech-tag">Resilience4j</span>
+                                <span class="tech-tag">Distributed Tracing</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Databases -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="tech-category">
+
+                            <div class="d-flex justify-content-between align-items-center">
+
+                                <div class="tech-icon">
+                                    <i class="bi bi-database"></i>
+                                </div>
+
+                                <span class="tech-number">04</span>
+
+                            </div>
+
+                            <h4>Databases & Storage</h4>
+
+                            <div class="tech-tags">
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">Redis</span>
+                                <span class="tech-tag">Elasticsearch</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DevOps -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="tech-category">
+
+                            <div class="d-flex justify-content-between align-items-center">
+
+                                <div class="tech-icon">
+                                    <i class="bi bi-boxes"></i>
+                                </div>
+
+                                <span class="tech-number">05</span>
+
+                            </div>
+
+                            <h4>DevOps & CI/CD</h4>
+
+                            <div class="tech-tags">
+                                <span class="tech-tag">Docker</span>
+                                <span class="tech-tag">Docker Compose</span>
+                                <span class="tech-tag">Jenkins</span>
+                                <span class="tech-tag">GitHub Actions</span>
+                                <span class="tech-tag">Git</span>
+                                <span class="tech-tag">GitHub</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Development Tools -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="tech-category">
+
+                            <div class="d-flex justify-content-between align-items-center">
+
+                                <div class="tech-icon">
+                                    <i class="bi bi-terminal"></i>
+                                </div>
+
+                                <span class="tech-number">06</span>
+
+                            </div>
+
+                            <h4>Tools & Observability</h4>
+
+                            <div class="tech-tags">
+                                <span class="tech-tag">Postman</span>
+                                <span class="tech-tag">Swagger / OpenAPI</span>
+                                <span class="tech-tag">Kibana</span>
+                                <span class="tech-tag">Zipkin</span>
+                                <span class="tech-tag">ELK Stack</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="tech-footer">
+                    <i class="bi bi-code-square me-2"></i>
+                    JAVA BACKEND · DISTRIBUTED SYSTEMS · MICROSERVICES · CLOUD & DEVOPS
+                </div>
 
             </div>
 
+        </section>
 
-            <div class="row g-4">
 
-                <!-- Programming Languages -->
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="tech-category">
-
-                        <div class="d-flex justify-content-between align-items-center">
-
-                            <div class="tech-icon">
-                                <i class="bi bi-code-slash"></i>
-                            </div>
-
-                            <span class="tech-number">01</span>
-
-                        </div>
-
-                        <h4>Programming Languages</h4>
-
-                        <div class="tech-tags">
-                            <span class="tech-tag">Java</span>
-                            <span class="tech-tag">SQL</span>
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">C</span>
-                            <span class="tech-tag">C++</span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Backend Development -->
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="tech-category">
-
-                        <div class="d-flex justify-content-between align-items-center">
-
-                            <div class="tech-icon">
-                                <i class="bi bi-server"></i>
-                            </div>
-
-                            <span class="tech-number">02</span>
-
-                        </div>
-
-                        <h4>Backend & Frameworks</h4>
-
-                        <div class="tech-tags">
-                            <span class="tech-tag">Spring Boot</span>
-                            <span class="tech-tag">Spring Security</span>
-                            <span class="tech-tag">Microservices</span>
-                            <span class="tech-tag">REST APIs</span>
-                            <span class="tech-tag">Thymeleaf</span>
-                            <span class="tech-tag">Keycloak</span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Distributed Systems -->
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="tech-category">
-
-                        <div class="d-flex justify-content-between align-items-center">
-
-                            <div class="tech-icon">
-                                <i class="bi bi-diagram-3"></i>
-                            </div>
-
-                            <span class="tech-number">03</span>
-
-                        </div>
-
-                        <h4>Distributed Systems</h4>
-
-                        <div class="tech-tags">
-                            <span class="tech-tag">Apache Kafka</span>
-                            <span class="tech-tag">RabbitMQ</span>
-                            <span class="tech-tag">Event-Driven Architecture</span>
-                            <span class="tech-tag">Resilience4j</span>
-                            <span class="tech-tag">Distributed Tracing</span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Databases -->
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="tech-category">
-
-                        <div class="d-flex justify-content-between align-items-center">
-
-                            <div class="tech-icon">
-                                <i class="bi bi-database"></i>
-                            </div>
-
-                            <span class="tech-number">04</span>
-
-                        </div>
-
-                        <h4>Databases & Storage</h4>
-
-                        <div class="tech-tags">
-                            <span class="tech-tag">MongoDB</span>
-                            <span class="tech-tag">MySQL</span>
-                            <span class="tech-tag">Redis</span>
-                            <span class="tech-tag">Elasticsearch</span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- DevOps -->
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="tech-category">
-
-                        <div class="d-flex justify-content-between align-items-center">
-
-                            <div class="tech-icon">
-                                <i class="bi bi-boxes"></i>
-                            </div>
-
-                            <span class="tech-number">05</span>
-
-                        </div>
-
-                        <h4>DevOps & CI/CD</h4>
-
-                        <div class="tech-tags">
-                            <span class="tech-tag">Docker</span>
-                            <span class="tech-tag">Docker Compose</span>
-                            <span class="tech-tag">Jenkins</span>
-                            <span class="tech-tag">GitHub Actions</span>
-                            <span class="tech-tag">Git</span>
-                            <span class="tech-tag">GitHub</span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Development Tools -->
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="tech-category">
-
-                        <div class="d-flex justify-content-between align-items-center">
-
-                            <div class="tech-icon">
-                                <i class="bi bi-terminal"></i>
-                            </div>
-
-                            <span class="tech-number">06</span>
-
-                        </div>
-
-                        <h4>Tools & Observability</h4>
-
-                        <div class="tech-tags">
-                            <span class="tech-tag">Postman</span>
-                            <span class="tech-tag">Swagger / OpenAPI</span>
-                            <span class="tech-tag">Kibana</span>
-                            <span class="tech-tag">Zipkin</span>
-                            <span class="tech-tag">ELK Stack</span>
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <div class="tech-footer">
-                <i class="bi bi-code-square me-2"></i>
-                JAVA BACKEND · DISTRIBUTED SYSTEMS · MICROSERVICES · CLOUD & DEVOPS
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ==========================================
+        <!-- ==========================================
          EDUCATION
     ========================================== -->
 
-    <section class="education-section">
-        <div class="container px-4 px-lg-5">
+        <section class="education-section">
+            <div class="container px-4 px-lg-5">
 
+                <div class="mb-5">
+
+                    <div class="resume-section-label mb-3">
+                        02 / Academic Background
+                    </div>
+
+                    <h2 class="resume-section-title mb-3">
+                        Education.
+                    </h2>
+
+                    <p class="resume-description">
+                        My academic journey and the foundation behind
+                        my interest in computer science and software engineering.
+                    </p>
+
+                </div>
+
+
+                <div class="education-timeline">
+
+
+                    <!-- MCA -->
+
+                    <div class="education-item">
+
+                        <div class="education-card">
+
+                            <div class="d-flex flex-wrap justify-content-between align-items-start gap-3">
+
+                                <div>
+
+                                    <div class="education-date">
+                                        2025 – 2027 (EXPECTED)
+                                    </div>
+
+                                    <h3 class="education-degree">
+                                        Master of Computer Applications
+                                        <span class="text-gradient">(MCA)</span>
+                                    </h3>
+
+                                    <div class="education-institute">
+                                        International Institute of Professional Studies,
+                                        DAVV, Indore
+                                    </div>
+
+                                </div>
+
+                                <span class="education-status">
+                                    Currently Pursuing
+                                </span>
+
+                            </div>
+
+                            <p class="education-details mb-0">
+                                Pursuing postgraduate studies with a focus on
+                                advanced computer science concepts, software
+                                engineering, backend development and emerging
+                                technologies.
+                            </p>
+
+                            <div class="education-score">
+                                <i class="bi bi-award me-1"></i>
+                                8.43 / 10 CGPA
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- BCA -->
+
+                    <div class="education-item">
+
+                        <div class="education-card">
+
+                            <div class="education-date">
+                                2022 – 2025
+                            </div>
+
+                            <h3 class="education-degree">
+                                Bachelor of Computer Applications
+                                <span class="text-gradient">(BCA)</span>
+                            </h3>
+
+                            <div class="education-institute">
+                                International Institute of Professional Studies,
+                                DAVV, Indore
+                            </div>
+
+                            <p class="education-details mb-0">
+                                Developed a foundation in programming,
+                                data structures, database management,
+                                algorithms and application development.
+                            </p>
+
+                            <div class="education-score">
+                                <i class="bi bi-award me-1"></i>
+                                7.46 / 10 CGPA
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CLASS XII -->
+
+                    <div class="education-item">
+
+                        <div class="education-card">
+
+                            <div class="education-date">
+                                2021 – 2022
+                            </div>
+
+                            <h3 class="education-degree">
+                                Senior Secondary
+                                <span class="text-gradient">(Class XII)</span>
+                            </h3>
+
+                            <div class="education-institute">
+                                Sandipani Academy, Mandleshwar · CBSE
+                            </div>
+
+                            <p class="education-details mb-0">
+                                Stream: Mathematics
+                            </p>
+
+                            <div class="education-score">
+                                73% · CBSE Board
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CLASS X -->
+
+                    <div class="education-item">
+
+                        <div class="education-card">
+
+                            <div class="education-date">
+                                2019 – 2020
+                            </div>
+
+                            <h3 class="education-degree">
+                                Secondary
+                                <span class="text-gradient">(Class X)</span>
+                            </h3>
+
+                            <div class="education-institute">
+                                Sandipani Academy, Mandleshwar · CBSE
+                            </div>
+
+                            <div class="education-score">
+                                82% · CBSE Board
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ==========================================
+         CREDENTIALS & ACHIEVEMENTS
+    ========================================== -->
+
+        <section class="container px-4 px-lg-5 credentials-section">
+
+            <!-- Section Heading -->
             <div class="mb-5">
 
                 <div class="resume-section-label mb-3">
-                    02 / Academic Background
+                    03 / Professional Development
                 </div>
 
                 <h2 class="resume-section-title mb-3">
-                    Education.
+                    Credentials & Achievements.
                 </h2>
 
                 <p class="resume-description">
-                    My academic journey and the foundation behind
-                    my interest in computer science and software engineering.
+                    Certifications, continuous learning and leadership
+                    experiences that complement my technical journey.
                 </p>
 
             </div>
 
 
-            <div class="education-timeline">
+            <!-- CERTIFICATIONS -->
+
+            <div class="mb-5">
+
+                <div class="credentials-subheading mb-4">
+                    <div class="credentials-subheading-icon">
+                        <i class="bi bi-patch-check"></i>
+                    </div>
+
+                    <div>
+                        <h3>Certifications</h3>
+                        <p>Technical learning and professional credentials</p>
+                    </div>
+                </div>
 
 
-                <!-- MCA -->
+                <div class="row g-4">
 
-                <div class="education-item">
+                    <!-- 1. Advanced SQL -->
 
-                    <div class="education-card">
+                    <div class="col-md-6 col-lg-4">
 
-                        <div class="d-flex flex-wrap justify-content-between align-items-start gap-3">
+                        <div class="credential-card">
 
-                            <div>
-
-                                <div class="education-date">
-                                    2025 – 2027 (EXPECTED)
-                                </div>
-
-                                <h3 class="education-degree">
-                                    Master of Computer Applications
-                                    <span class="text-gradient">(MCA)</span>
-                                </h3>
-
-                                <div class="education-institute">
-                                    International Institute of Professional Studies,
-                                    DAVV, Indore
-                                </div>
-
+                            <div class="credential-top">
+                                <span class="credential-category">DATABASES</span>
+                                <i class="bi bi-database credential-icon"></i>
                             </div>
 
-                            <span class="education-status">
-                                Currently Pursuing
-                            </span>
+                            <h4>Advanced SQL</h4>
+
+                            <p class="credential-issuer">
+                                <i class="bi bi-award me-1"></i>
+                                Kaggle
+                            </p>
+
+                            <p class="credential-description">
+                                Advanced SQL concepts and querying
+                                techniques for working with relational data.
+                            </p>
+
+                            <a href="https://www.kaggle.com/learn/certification/dhinithyaverma/advanced-sql"
+                                target="_blank" rel="noopener noreferrer" class="credential-link">
+
+                                Verify Certificate
+                                <i class="bi bi-arrow-up-right"></i>
+
+                            </a>
 
                         </div>
 
-                        <p class="education-details mb-0">
-                            Pursuing postgraduate studies with a focus on
-                            advanced computer science concepts, software
-                            engineering, backend development and emerging
-                            technologies.
-                        </p>
+                    </div>
 
-                        <div class="education-score">
-                            <i class="bi bi-award me-1"></i>
-                            8.43 / 10 CGPA
+
+                    <!-- 2. MongoDB -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="credential-card">
+
+                            <div class="credential-top">
+                                <span class="credential-category">DATABASES</span>
+                                <i class="bi bi-database-fill credential-icon"></i>
+                            </div>
+
+                            <h4>MongoDB Developer's Toolkit</h4>
+
+                            <p class="credential-issuer">
+                                <i class="bi bi-award me-1"></i>
+                                GeeksforGeeks
+                            </p>
+
+                            <p class="credential-description">
+                                Learning and practical exposure to MongoDB
+                                development and database operations.
+                            </p>
+
+                            <a href="https://www.geeksforgeeks.org/certificate/d05c37395d0c1e95896e4c4f7ae65137"
+                                target="_blank" rel="noopener noreferrer" class="credential-link">
+
+                                Verify Certificate
+                                <i class="bi bi-arrow-up-right"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- 3. Postman -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="credential-card">
+
+                            <div class="credential-top">
+                                <span class="credential-category">API DEVELOPMENT</span>
+                                <i class="bi bi-braces credential-icon"></i>
+                            </div>
+
+                            <h4>API Fundamentals Student Expert</h4>
+
+                            <p class="credential-issuer">
+                                <i class="bi bi-award me-1"></i>
+                                Postman
+                            </p>
+
+                            <p class="credential-description">
+                                API fundamentals, HTTP concepts and
+                                API testing using Postman.
+                            </p>
+
+                            <a href="https://badgr.com/public/assertions/dCrUXkniRrq94mcXX67KAw" target="_blank"
+                                rel="noopener noreferrer" class="credential-link">
+
+                                Verify Certificate
+                                <i class="bi bi-arrow-up-right"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- 4. IBM Cloud -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="credential-card">
+
+                            <div class="credential-top">
+                                <span class="credential-category">CLOUD COMPUTING</span>
+                                <i class="bi bi-cloud credential-icon"></i>
+                            </div>
+
+                            <h4>Cloud Computing Fundamentals</h4>
+
+                            <p class="credential-issuer">
+                                <i class="bi bi-award me-1"></i>
+                                IBM SkillsBuild
+                            </p>
+
+                            <p class="credential-description">
+                                Fundamentals of cloud computing,
+                                cloud services and infrastructure concepts.
+                            </p>
+
+                            <a href="https://www.credly.com/badges/64b8f2da-5608-467e-a59b-c28c30a84f67/linked_in_profile"
+                                target="_blank" rel="noopener noreferrer" class="credential-link">
+
+                                Verify Certificate
+                                <i class="bi bi-arrow-up-right"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- 5. Git & GitHub -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="credential-card">
+
+                            <div class="credential-top">
+                                <span class="credential-category">DEVELOPER WORKFLOW</span>
+                                <i class="bi bi-git credential-icon"></i>
+                            </div>
+
+                            <h4>Git & GitHub Bootcamp</h4>
+
+                            <p class="credential-issuer">
+                                <i class="bi bi-award me-1"></i>
+                                LetsUpgrade
+                            </p>
+
+                            <p class="credential-description">
+                                Version control fundamentals and
+                                GitHub-based development workflows.
+                            </p>
+
+                            <a href="https://verify.letsupgrade.in/certificate/LUEGGMAR1252609" target="_blank"
+                                rel="noopener noreferrer" class="credential-link">
+
+                                Verify Certificate
+                                <i class="bi bi-arrow-up-right"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- 6. Generative AI -->
+
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="credential-card">
+
+                            <div class="credential-top">
+                                <span class="credential-category">GENERATIVE AI</span>
+                                <i class="bi bi-stars credential-icon"></i>
+                            </div>
+
+                            <h4>Career Essentials in Generative AI</h4>
+
+                            <p class="credential-issuer">
+                                <i class="bi bi-award me-1"></i>
+                                Microsoft & LinkedIn Learning
+                            </p>
+
+                            <p class="credential-description">
+                                Foundational knowledge of generative AI
+                                concepts, applications and responsible use.
+                            </p>
+
+                            <a href="https://www.linkedin.com/learning/certificates/683b4f936e8e8a75099594342a073f09c889cbea535dfc7ad4ad512a0d646e16"
+                                target="_blank" rel="noopener noreferrer" class="credential-link">
+
+                                Verify Certificate
+                                <i class="bi bi-arrow-up-right"></i>
+
+                            </a>
+
                         </div>
 
                     </div>
 
                 </div>
 
+            </div>
 
-                <!-- BCA -->
 
-                <div class="education-item">
+            <!-- LEADERSHIP & RECOGNITION -->
 
-                    <div class="education-card">
+            <div class="leadership-section mt-5">
 
-                        <div class="education-date">
-                            2022 – 2025
-                        </div>
+                <div class="credentials-subheading mb-4">
 
-                        <h3 class="education-degree">
-                            Bachelor of Computer Applications
-                            <span class="text-gradient">(BCA)</span>
-                        </h3>
+                    <div class="credentials-subheading-icon">
+                        <i class="bi bi-trophy"></i>
+                    </div>
 
-                        <div class="education-institute">
-                            International Institute of Professional Studies,
-                            DAVV, Indore
-                        </div>
-
-                        <p class="education-details mb-0">
-                            Developed a foundation in programming,
-                            data structures, database management,
-                            algorithms and application development.
-                        </p>
-
-                        <div class="education-score">
-                            <i class="bi bi-award me-1"></i>
-                            7.46 / 10 CGPA
-                        </div>
-
+                    <div>
+                        <h3>Leadership & Recognition</h3>
+                        <p>Beyond academics and technical development</p>
                     </div>
 
                 </div>
 
 
-                <!-- CLASS XII -->
+                <div class="row g-4">
 
-                <div class="education-item">
+                    <!-- NCC Leadership -->
 
-                    <div class="education-card">
+                    <div class="col-md-6">
 
-                        <div class="education-date">
-                            2021 – 2022
-                        </div>
+                        <div class="recognition-card">
 
-                        <h3 class="education-degree">
-                            Senior Secondary
-                            <span class="text-gradient">(Class XII)</span>
-                        </h3>
+                            <div class="recognition-icon">
+                                <i class="bi bi-shield-check"></i>
+                            </div>
 
-                        <div class="education-institute">
-                            Sandipani Academy, Mandleshwar · CBSE
-                        </div>
+                            <h4>NCC Leadership</h4>
 
-                        <p class="education-details mb-0">
-                            Stream: Mathematics
-                        </p>
+                            <p>
+                                Served in the NCC Junior Wing as a
+                                <strong>Junior Under Officer (JUO)</strong>
+                                and progressed to
+                                <strong>Senior Under Officer (SUO)</strong>.
+                                Developed leadership, discipline and
+                                teamwork through NCC activities.
+                            </p>
 
-                        <div class="education-score">
-                            73% · CBSE Board
                         </div>
 
                     </div>
 
-                </div>
 
+                    <!-- Best Cadet -->
 
-                <!-- CLASS X -->
+                    <div class="col-md-6">
 
-                <div class="education-item">
+                        <div class="recognition-card">
 
-                    <div class="education-card">
+                            <div class="recognition-icon">
+                                <i class="bi bi-trophy"></i>
+                            </div>
 
-                        <div class="education-date">
-                            2019 – 2020
-                        </div>
+                            <h4>Best Cadet Recognition</h4>
 
-                        <h3 class="education-degree">
-                            Secondary
-                            <span class="text-gradient">(Class X)</span>
-                        </h3>
+                            <p>
+                                Recognized as a
+                                <strong>Best Cadet</strong>
+                                during school NCC activities for commitment,
+                                discipline and participation.
+                            </p>
 
-                        <div class="education-institute">
-                            Sandipani Academy, Mandleshwar · CBSE
-                        </div>
-
-                        <div class="education-score">
-                            82% · CBSE Board
                         </div>
 
                     </div>
@@ -930,431 +1260,75 @@
 
             </div>
 
-        </div>
+        </section>
 
-    </section>
 
 
-
-    <!-- ==========================================
-         CREDENTIALS & ACHIEVEMENTS
-    ========================================== -->
-
-    <section class="container px-4 px-lg-5 credentials-section">
-
-        <!-- Section Heading -->
-        <div class="mb-5">
-
-            <div class="resume-section-label mb-3">
-                03 / Professional Development
-            </div>
-
-            <h2 class="resume-section-title mb-3">
-                Credentials & Achievements.
-            </h2>
-
-            <p class="resume-description">
-                Certifications, continuous learning and leadership
-                experiences that complement my technical journey.
-            </p>
-
-        </div>
-
-
-        <!-- CERTIFICATIONS -->
-
-        <div class="mb-5">
-
-            <div class="credentials-subheading mb-4">
-                <div class="credentials-subheading-icon">
-                    <i class="bi bi-patch-check"></i>
-                </div>
-
-                <div>
-                    <h3>Certifications</h3>
-                    <p>Technical learning and professional credentials</p>
-                </div>
-            </div>
-
-
-            <div class="row g-4">
-
-                <!-- 1. Advanced SQL -->
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="credential-card">
-
-                        <div class="credential-top">
-                            <span class="credential-category">DATABASES</span>
-                            <i class="bi bi-database credential-icon"></i>
-                        </div>
-
-                        <h4>Advanced SQL</h4>
-
-                        <p class="credential-issuer">
-                            <i class="bi bi-award me-1"></i>
-                            Kaggle
-                        </p>
-
-                        <p class="credential-description">
-                            Advanced SQL concepts and querying
-                            techniques for working with relational data.
-                        </p>
-
-                        <a href="https://www.kaggle.com/learn/certification/dhinithyaverma/advanced-sql"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="credential-link">
-
-                            Verify Certificate
-                            <i class="bi bi-arrow-up-right"></i>
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <!-- 2. MongoDB -->
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="credential-card">
-
-                        <div class="credential-top">
-                            <span class="credential-category">DATABASES</span>
-                            <i class="bi bi-database-fill credential-icon"></i>
-                        </div>
-
-                        <h4>MongoDB Developer's Toolkit</h4>
-
-                        <p class="credential-issuer">
-                            <i class="bi bi-award me-1"></i>
-                            GeeksforGeeks
-                        </p>
-
-                        <p class="credential-description">
-                            Learning and practical exposure to MongoDB
-                            development and database operations.
-                        </p>
-
-                        <a href="https://www.geeksforgeeks.org/certificate/d05c37395d0c1e95896e4c4f7ae65137"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="credential-link">
-
-                            Verify Certificate
-                            <i class="bi bi-arrow-up-right"></i>
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <!-- 3. Postman -->
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="credential-card">
-
-                        <div class="credential-top">
-                            <span class="credential-category">API DEVELOPMENT</span>
-                            <i class="bi bi-braces credential-icon"></i>
-                        </div>
-
-                        <h4>API Fundamentals Student Expert</h4>
-
-                        <p class="credential-issuer">
-                            <i class="bi bi-award me-1"></i>
-                            Postman
-                        </p>
-
-                        <p class="credential-description">
-                            API fundamentals, HTTP concepts and
-                            API testing using Postman.
-                        </p>
-
-                        <a href="https://badgr.com/public/assertions/dCrUXkniRrq94mcXX67KAw"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="credential-link">
-
-                            Verify Certificate
-                            <i class="bi bi-arrow-up-right"></i>
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <!-- 4. IBM Cloud -->
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="credential-card">
-
-                        <div class="credential-top">
-                            <span class="credential-category">CLOUD COMPUTING</span>
-                            <i class="bi bi-cloud credential-icon"></i>
-                        </div>
-
-                        <h4>Cloud Computing Fundamentals</h4>
-
-                        <p class="credential-issuer">
-                            <i class="bi bi-award me-1"></i>
-                            IBM SkillsBuild
-                        </p>
-
-                        <p class="credential-description">
-                            Fundamentals of cloud computing,
-                            cloud services and infrastructure concepts.
-                        </p>
-
-                        <a href="https://www.credly.com/badges/64b8f2da-5608-467e-a59b-c28c30a84f67/linked_in_profile"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="credential-link">
-
-                            Verify Certificate
-                            <i class="bi bi-arrow-up-right"></i>
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <!-- 5. Git & GitHub -->
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="credential-card">
-
-                        <div class="credential-top">
-                            <span class="credential-category">DEVELOPER WORKFLOW</span>
-                            <i class="bi bi-git credential-icon"></i>
-                        </div>
-
-                        <h4>Git & GitHub Bootcamp</h4>
-
-                        <p class="credential-issuer">
-                            <i class="bi bi-award me-1"></i>
-                            LetsUpgrade
-                        </p>
-
-                        <p class="credential-description">
-                            Version control fundamentals and
-                            GitHub-based development workflows.
-                        </p>
-
-                        <a href="https://verify.letsupgrade.in/certificate/LUEGGMAR1252609"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="credential-link">
-
-                            Verify Certificate
-                            <i class="bi bi-arrow-up-right"></i>
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-                <!-- 6. Generative AI -->
-
-                <div class="col-md-6 col-lg-4">
-
-                    <div class="credential-card">
-
-                        <div class="credential-top">
-                            <span class="credential-category">GENERATIVE AI</span>
-                            <i class="bi bi-stars credential-icon"></i>
-                        </div>
-
-                        <h4>Career Essentials in Generative AI</h4>
-
-                        <p class="credential-issuer">
-                            <i class="bi bi-award me-1"></i>
-                            Microsoft & LinkedIn Learning
-                        </p>
-
-                        <p class="credential-description">
-                            Foundational knowledge of generative AI
-                            concepts, applications and responsible use.
-                        </p>
-
-                        <a href="https://www.linkedin.com/learning/certificates/683b4f936e8e8a75099594342a073f09c889cbea535dfc7ad4ad512a0d646e16"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           class="credential-link">
-
-                            Verify Certificate
-                            <i class="bi bi-arrow-up-right"></i>
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <!-- LEADERSHIP & RECOGNITION -->
-
-        <div class="leadership-section mt-5">
-
-            <div class="credentials-subheading mb-4">
-
-                <div class="credentials-subheading-icon">
-                    <i class="bi bi-trophy"></i>
-                </div>
-
-                <div>
-                    <h3>Leadership & Recognition</h3>
-                    <p>Beyond academics and technical development</p>
-                </div>
-
-            </div>
-
-
-            <div class="row g-4">
-
-                <!-- NCC Leadership -->
-
-                <div class="col-md-6">
-
-                    <div class="recognition-card">
-
-                        <div class="recognition-icon">
-                            <i class="bi bi-shield-check"></i>
-                        </div>
-
-                        <h4>NCC Leadership</h4>
-
-                        <p>
-                            Served in the NCC Junior Wing as a
-                            <strong>Junior Under Officer (JUO)</strong>
-                            and progressed to
-                            <strong>Senior Under Officer (SUO)</strong>.
-                            Developed leadership, discipline and
-                            teamwork through NCC activities.
-                        </p>
-
-                    </div>
-
-                </div>
-
-
-                <!-- Best Cadet -->
-
-                <div class="col-md-6">
-
-                    <div class="recognition-card">
-
-                        <div class="recognition-icon">
-                            <i class="bi bi-trophy"></i>
-                        </div>
-
-                        <h4>Best Cadet Recognition</h4>
-
-                        <p>
-                            Recognized as a
-                            <strong>Best Cadet</strong>
-                            during school NCC activities for commitment,
-                            discipline and participation.
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-
-    <!-- ==========================================
+        <!-- ==========================================
          VIEW / DOWNLOAD RESUME
     ========================================== -->
 
-    <section class="container px-4 px-lg-5">
+        <section class="container px-4 px-lg-5">
 
-        <div class="resume-cta text-center">
+            <div class="resume-cta text-center">
 
-            <div class="resume-section-label mb-3">
-                Want the complete picture?
+                <div class="resume-section-label mb-3">
+                    Want the complete picture?
+                </div>
+
+                <h2 class="mb-3">
+                    Let's take a closer look.
+                </h2>
+
+                <p class="mb-4">
+                    Explore my complete resume or download a copy
+                    for future reference.
+                </p>
+
+                <div class="d-flex justify-content-center gap-3 flex-wrap">
+
+                    <a href="/assets/Dhinithya-Resume.pdf" target="_blank" rel="noopener noreferrer"
+                        class="btn resume-btn-primary btn-lg px-4 py-3 fw-bold">
+
+                        <i class="bi bi-eye me-2"></i>
+                        View Resume
+
+                    </a>
+
+
+                    <a href="/assets/Dhinithya-Resume.pdf" download
+                        class="btn resume-btn-outline btn-lg px-4 py-3 fw-bold">
+
+                        <i class="bi bi-download me-2"></i>
+                        Download PDF
+
+                    </a>
+
+                </div>
+
             </div>
 
-            <h2 class="mb-3">
-                Let's take a closer look.
-            </h2>
+        </section>
 
-            <p class="mb-4">
-                Explore my complete resume or download a copy
-                for future reference.
-            </p>
-
-            <div class="d-flex justify-content-center gap-3 flex-wrap">
-
-                <a href="/assets/Dhinithya-Resume.pdf"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="btn resume-btn-primary btn-lg px-4 py-3 fw-bold">
-
-                    <i class="bi bi-eye me-2"></i>
-                    View Resume
-
-                </a>
+    </main>
 
 
-                <a href="/assets/Dhinithya-Resume.pdf"
-                   download
-                   class="btn resume-btn-outline btn-lg px-4 py-3 fw-bold">
-
-                    <i class="bi bi-download me-2"></i>
-                    Download PDF
-
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-</main>
-
-
-<!-- ==========================================
+    <!-- ==========================================
      FOOTER
 ========================================== -->
 
-<div th:insert="footer :: footer"></div>
+    <div th:insert="footer :: footer"></div>
 
 
-<!-- Bootstrap JS -->
+    <!-- Bootstrap JS -->
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js">
-</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js">
+    </script>
 
-<!-- Core Theme JS -->
+    <!-- Core Theme JS -->
 
-<script src="assets/js/scripts.js"></script>
+    <script src="assets/js/scripts.js"></script>
 
 </body>
+
 </html>
