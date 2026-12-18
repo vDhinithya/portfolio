@@ -11,7 +11,7 @@
     --project-purple-dark: #5838b6;
     --project-line: #e9e7ef;
     --project-surface: #ffffff;
-    background: #fbfaff;
+    background: transparent;
     color: var(--project-ink);
     overflow: hidden;
 }

@@ -53,7 +53,7 @@
   --bs-white-rgb: 255, 255, 255;
   --bs-black-rgb: 0, 0, 0;
   --bs-body-color-rgb: 36, 35, 51;
-  --bs-body-bg-rgb: 248, 248, 252;
+  --bs-body-bg-rgb: 247, 246, 244;
   --bs-font-sans-serif: "Plus Jakarta Sans";
   --bs-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
@@ -62,7 +62,7 @@
   --bs-body-font-weight: 400;
   --bs-body-line-height: 1.5;
   --bs-body-color: #242333;
-  --bs-body-bg: #f8f8fc;
+  --bs-body-bg: #f7f6f4;
   --bs-border-width: 1px;
   --bs-border-style: solid;
   --bs-border-color: #e5e3ed;
@@ -11842,7 +11842,7 @@ html {
    ========================================================== */
 
 :root {
-  --portfolio-canvas: #f8f8fc;
+  --portfolio-canvas: #f7f6f4;
   --portfolio-white: #ffffff;
   --portfolio-ink: #242333;
   --portfolio-muted: #777687;
@@ -11864,7 +11864,7 @@ html {
   --bs-body-color: var(--portfolio-ink);
   --bs-body-color-rgb: 36, 35, 51;
   --bs-body-bg: var(--portfolio-canvas);
-  --bs-body-bg-rgb: 248, 248, 252;
+  --bs-body-bg-rgb: 247, 246, 244;
   --bs-border-color: var(--portfolio-border);
   --bs-link-color: var(--portfolio-violet);
   --bs-link-hover-color: var(--portfolio-violet-hover);
@@ -11876,6 +11876,10 @@ html,
 body {
   background-color: var(--portfolio-canvas);
   color: var(--portfolio-ink);
+}
+
+body {
+  isolation: isolate;
 }
 
 ::selection {
@@ -12160,110 +12164,71 @@ footer a:hover,
 }
 
 /* =========================================
-   PORTFOLIO — ABSTRACT BACKGROUND SYSTEM
+   PORTFOLIO — PAGE-WIDE ABSTRACT BACKGROUND
+   Consistent #F7F6F4 canvas with subtle,
+   non-intrusive geometric & network motifs
    ========================================= */
 
-:root {
-    --pattern-violet: 128, 100, 184;
-    --pattern-plum: 48, 43, 56;
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
 }
 
-/* Common base */
-
-.portfolio-bg {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    background-color: #f7f6f4;
+/* Soft radial glows + subtle dotted matrix */
+body::before {
+  background-image:
+    radial-gradient(circle at 12% 16%, rgba(128, 100, 184, 0.08) 0%, transparent 38%),
+    radial-gradient(circle at 88% 78%, rgba(48, 43, 56, 0.05) 0%, transparent 42%),
+    radial-gradient(circle at 82% 14%, rgba(128, 100, 184, 0.06) 0%, transparent 30%),
+    radial-gradient(rgba(128, 100, 184, 0.11) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    38px 38px;
+  background-position:
+    0 0,
+    0 0,
+    0 0,
+    18px 18px;
 }
 
-/* Keep actual content above background decoration */
-
-.portfolio-bg > * {
-    position: relative;
-    z-index: 1;
+/* Orbital rings, minimal crosses, and distributed-systems node lines */
+body::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1440' height='900' viewBox='0 0 1440 900' fill='none'%3E%3Cg stroke='rgba(128,100,184,0.12)' stroke-width='1'%3E%3Ccircle cx='120' cy='165' r='115'/%3E%3Ccircle cx='120' cy='165' r='165' stroke='rgba(48,43,56,0.05)' stroke-dasharray='4 8'/%3E%3Ccircle cx='1310' cy='210' r='145'/%3E%3Ccircle cx='1310' cy='210' r='205' stroke='rgba(128,100,184,0.08)'/%3E%3Ccircle cx='1240' cy='760' r='125' stroke='rgba(48,43,56,0.06)'/%3E%3Ccircle cx='180' cy='770' r='90' stroke='rgba(128,100,184,0.10)' stroke-dasharray='3 7'/%3E%3C/g%3E%3Cg stroke='rgba(128,100,184,0.12)' stroke-width='1'%3E%3Cpath d='M86 430 L168 382 L214 452 L134 504 Z'/%3E%3Cpath d='M168 382 L248 345' stroke-dasharray='3 5'/%3E%3Cpath d='M1215 470 L1305 420 L1365 505 L1278 555'/%3E%3Cpath d='M1305 420 L1388 395' stroke-dasharray='3 5'/%3E%3Cpath d='M360 110 L435 78 L492 128' stroke='rgba(48,43,56,0.06)'/%3E%3Cpath d='M980 790 L1065 745 L1135 805' stroke='rgba(48,43,56,0.06)'/%3E%3C/g%3E%3Cg fill='%23F7F6F4' stroke='rgba(128,100,184,0.18)' stroke-width='1.2'%3E%3Ccircle cx='86' cy='430' r='3.5'/%3E%3Ccircle cx='168' cy='382' r='4'/%3E%3Ccircle cx='214' cy='452' r='3'/%3E%3Ccircle cx='134' cy='504' r='3.5'/%3E%3Ccircle cx='1215' cy='470' r='3.5'/%3E%3Ccircle cx='1305' cy='420' r='4'/%3E%3Ccircle cx='1365' cy='505' r='3.5'/%3E%3Ccircle cx='435' cy='78' r='3'/%3E%3Ccircle cx='1065' cy='745' r='3'/%3E%3C/g%3E%3Cg stroke='rgba(128,100,184,0.14)' stroke-width='1.2' stroke-linecap='round'%3E%3Cpath d='M290 220 v10 M285 225 h10'/%3E%3Cpath d='M1110 135 v10 M1105 140 h10'/%3E%3Cpath d='M1155 630 v10 M1150 635 h10'/%3E%3Cpath d='M245 645 v10 M240 650 h10'/%3E%3Crect x='330' y='710' width='8' height='8' transform='rotate(45 334 714)' fill='none' stroke='rgba(48,43,56,0.08)'/%3E%3Crect x='1090' y='285' width='7' height='7' transform='rotate(45 1093.5 288.5)' fill='none' stroke='rgba(128,100,184,0.12)'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
 }
 
-
-        0 0 0 35px rgba(var(--pattern-violet), 0.025),
-        0 0 0 75px rgba(var(--pattern-violet), 0.02);
+/* Subtle per-page placement variation while keeping the exact same visual language */
+body:has(.home-page)::after {
+  background-position: 48% 46%;
 }
 
-.portfolio-bg-circles::after {
-    width: 220px;
-    height: 220px;
-    bottom: -130px;
-    left: -70px;
-    box-shadow:
-        0 0 0 30px rgba(var(--pattern-violet), 0.025),
-        0 0 0 60px rgba(var(--pattern-violet), 0.02);
+body:has(.projects-section)::after {
+  background-position: 54% 52%;
 }
 
-/* =========================================
-   5. NETWORK / CONNECTION PATTERN
-   Best for: Backend and distributed systems
-   ========================================= */
-
-.portfolio-bg-network {
-    background-image:
-        radial-gradient(
-            circle,
-            rgba(var(--pattern-violet), 0.22) 2px,
-            transparent 2.5px
-        ),
-        linear-gradient(
-            30deg,
-            transparent 49.7%,
-            rgba(var(--pattern-violet), 0.07) 50%,
-            transparent 50.3%
-        ),
-        linear-gradient(
-            150deg,
-            transparent 49.7%,
-            rgba(var(--pattern-violet), 0.07) 50%,
-            transparent 50.3%
-        );
-    background-size:
-        75px 75px,
-        110px 110px,
-        110px 110px;
+body.resume-page::after {
+  background-position: 46% 54%;
 }
-
-/* =========================================
-   6. MINIMAL GLOW
-   Best for: Section headings and CTA areas
-   ========================================= */
-
-.portfolio-bg-glow {
-    background-image:
-        radial-gradient(
-            ellipse at 50% 0%,
-            rgba(var(--pattern-violet), 0.10),
-            transparent 65%
-        );
-}
-
-/* =========================================
-   RESPONSIVE ADJUSTMENTS
-   ========================================= */
 
 @media (max-width: 768px) {
-    .portfolio-bg-circles::before {
-        width: 240px;
-        height: 240px;
-        right: -130px;
-    }
+  body::before {
+    background-size:
+      100% 100%,
+      100% 100%,
+      100% 100%,
+      30px 30px;
+  }
 
-    .portfolio-bg-circles::after {
-        width: 150px;
-        height: 150px;
-        left: -90px;
-    }
-
-    .portfolio-bg-grid {
-        background-size:
-            32px 32px,
-            32px 32px,
-            auto;
-    }
+  body::after {
+    opacity: 0.75;
+    background-size: 165% auto;
+  }
 }

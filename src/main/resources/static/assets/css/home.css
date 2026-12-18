@@ -14,7 +14,7 @@
     --home-accent-light: #a58bd4;
     --home-border: rgba(49, 43, 57, 0.10);
 
-    background: var(--home-bg);
+    background: transparent;
     color: var(--home-text);
     overflow: hidden;
 }
@@ -32,8 +32,7 @@
             circle at 80% 45%,
             rgba(128, 100, 184, 0.10),
             transparent 28%
-        ),
-        linear-gradient(135deg, #faf9f7 0%, #f2f0f3 100%);
+        );
 }
 
 .home-hero::before {
@@ -551,7 +550,7 @@
 
 .home-closing-section {
     padding: 90px 0;
-    background: var(--home-bg);
+    background: transparent;
 }
 
 .home-closing-card {
