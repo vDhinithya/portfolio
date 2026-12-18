@@ -1,0 +1,595 @@
+
+/* ==========================================
+   RESUME PAGE - MAIN STYLES
+========================================== */
+
+.resume-page {
+    background: #f8f8fc;
+    color: #242333;
+}
+
+.resume-eyebrow,
+.resume-section-label {
+    color: #7652d6;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+}
+
+.resume-title {
+    color: #242333;
+    font-size: clamp(42px, 6vw, 65px);
+    font-weight: 800;
+    letter-spacing: -2.5px;
+}
+
+.resume-description {
+    max-width: 650px;
+    color: #777687;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.resume-section-title {
+    color: #242333;
+    font-size: clamp(28px, 4vw, 38px);
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+
+/* ==========================================
+   TECH ARSENAL
+========================================== */
+
+.tech-section {
+    position: relative;
+    overflow: hidden;
+    padding: 55px 45px;
+    border-radius: 22px;
+
+    background:
+        radial-gradient(
+            ellipse at 85% 10%,
+            rgba(118, 82, 214, .25),
+            transparent 45%
+        ),
+        linear-gradient(
+            125deg,
+            #171627,
+            #28203f 56%,
+            #3b2b63
+        );
+
+    box-shadow: 0 18px 45px rgba(23, 22, 39, .12);
+}
+
+.tech-section .resume-section-title {
+    color: #fff;
+}
+
+.tech-description {
+    max-width: 650px;
+    color: #c5c0d4;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.tech-category {
+    height: 100%;
+    padding: 25px;
+    border-radius: 14px;
+
+    background: rgba(255, 255, 255, .045);
+    border: 1px solid rgba(184, 164, 255, .17);
+
+    transition: transform .25s ease,
+                background .25s ease,
+                border-color .25s ease;
+}
+
+.tech-category:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, .075);
+    border-color: rgba(184, 164, 255, .4);
+}
+
+.tech-number {
+    color: #b8a4ff;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.tech-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #c5b4ff;
+    background: rgba(118, 82, 214, .17);
+    border: 1px solid rgba(184, 164, 255, .2);
+    border-radius: 11px;
+    font-size: 19px;
+}
+
+.tech-category h4 {
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 17px 0 15px;
+}
+
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tech-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 11px;
+
+    color: #ded6f4;
+    font-size: 12px;
+    font-weight: 500;
+
+    background: rgba(184, 164, 255, .09);
+    border: 1px solid rgba(184, 164, 255, .15);
+    border-radius: 6px;
+}
+
+.tech-footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, .12);
+
+    color: #b8a4ff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+/* ==========================================
+   EDUCATION TIMELINE
+========================================== */
+
+.education-section {
+    padding: 85px 0 35px;
+}
+
+.education-timeline {
+    position: relative;
+    padding-left: 32px;
+}
+
+.education-timeline::before {
+    content: "";
+    position: absolute;
+    left: 8px;
+    top: 10px;
+    bottom: 15px;
+    width: 2px;
+
+    background: linear-gradient(
+        to bottom,
+        #7652d6,
+        #d8cdef,
+        transparent
+    );
+}
+
+.education-item {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.education-item::before {
+    content: "";
+    position: absolute;
+    left: -30px;
+    top: 28px;
+
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+
+    background: #7652d6;
+    border: 3px solid #f8f8fc;
+    box-shadow: 0 0 0 3px rgba(118, 82, 214, .18);
+}
+
+.education-card {
+    padding: 28px;
+    background: #fff;
+    border: 1px solid #e9e6f0;
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px rgba(23, 22, 39, .045);
+
+    transition: transform .25s ease,
+                box-shadow .25s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 13px 32px rgba(23, 22, 39, .09);
+}
+
+.education-date {
+    color: #7652d6;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.education-degree {
+    color: #242333;
+    font-size: 19px;
+    font-weight: 800;
+    margin: 10px 0 6px;
+}
+
+.education-institute {
+    color: #777687;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.education-details {
+    color: #777687;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 13px;
+}
+
+.education-score {
+    display: inline-block;
+    padding: 8px 13px;
+    margin-top: 15px;
+
+    color: #7652d6;
+    background: #f1edfb;
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.education-status {
+    display: inline-block;
+    padding: 6px 10px;
+
+    color: #7652d6;
+    background: #f1edfb;
+    border-radius: 6px;
+
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+
+/* ==========================================
+   CREDENTIALS & CERTIFICATIONS
+========================================== */
+
+.credentials-section {
+    padding-top: 65px;
+    padding-bottom: 45px;
+}
+
+.credentials-subheading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.credentials-subheading-icon {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #7652d6;
+    background: #f1edfb;
+    border: 1px solid #e6def8;
+    border-radius: 12px;
+
+    font-size: 19px;
+}
+
+.credentials-subheading h3 {
+    color: #242333;
+    font-size: 20px;
+    font-weight: 800;
+    margin: 0 0 4px;
+}
+
+.credentials-subheading p {
+    color: #777687;
+    font-size: 12px;
+    margin: 0;
+}
+
+
+/* Certification Cards */
+
+.credential-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+    min-height: 245px;
+    padding: 24px;
+
+    background: #fff;
+    border: 1px solid #e9e6f0;
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px rgba(23, 22, 39, .045);
+
+    transition: transform .25s ease,
+                box-shadow .25s ease,
+                border-color .25s ease;
+}
+
+.credential-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(118, 82, 214, .4);
+    box-shadow: 0 15px 35px rgba(23, 22, 39, .09);
+}
+
+.credential-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.credential-category {
+    display: inline-block;
+    padding: 6px 9px;
+
+    color: #7652d6;
+    background: #f1edfb;
+    border-radius: 5px;
+
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: .8px;
+}
+
+.credential-icon {
+    color: #7652d6;
+    font-size: 21px;
+}
+
+.credential-card h4 {
+    color: #242333;
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.credential-issuer {
+    color: #7652d6;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.credential-description {
+    color: #777687;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.credential-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+
+    margin-top: auto;
+    width: fit-content;
+
+    color: #7652d6;
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+
+    transition: color .2s ease, gap .2s ease;
+}
+
+.credential-link:hover {
+    color: #4e329f;
+    gap: 11px;
+}
+
+
+/* ==========================================
+   LEADERSHIP & RECOGNITION
+========================================== */
+
+.leadership-section {
+    padding-top: 15px;
+}
+
+.recognition-card {
+    height: 100%;
+    padding: 30px;
+
+    background: #fff;
+    border: 1px solid #e9e6f0;
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px rgba(23, 22, 39, .045);
+
+    transition: transform .25s ease,
+                box-shadow .25s ease;
+}
+
+.recognition-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 13px 32px rgba(23, 22, 39, .09);
+}
+
+.recognition-icon {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #7652d6;
+    background: #f1edfb;
+    border-radius: 12px;
+
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.recognition-card h4 {
+    color: #242333;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.recognition-card p {
+    color: #777687;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* ==========================================
+   RESUME DOWNLOAD CTA
+========================================== */
+
+.resume-cta {
+    position: relative;
+    overflow: hidden;
+
+    padding: 60px 25px;
+    margin: 65px 0;
+
+    border-radius: 20px;
+
+    background:
+        radial-gradient(
+            ellipse at 80% 15%,
+            rgba(118, 82, 214, .23),
+            transparent 45%
+        ),
+        linear-gradient(
+            125deg,
+            #171627,
+            #28203f 60%,
+            #3b2b63
+        );
+}
+
+.resume-cta h2 {
+    color: #fff;
+    font-size: clamp(27px, 4vw, 38px);
+    font-weight: 800;
+}
+
+.resume-cta p {
+    color: #c5c0d4;
+    font-size: 14px;
+}
+
+.resume-btn-primary {
+    color: #fff;
+    background: #7652d6;
+    border: 1px solid #7652d6;
+    border-radius: 8px;
+}
+
+.resume-btn-primary:hover {
+    color: #fff;
+    background: #5639b5;
+    border-color: #5639b5;
+}
+
+.resume-btn-outline {
+    color: #fff;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, .6);
+    border-radius: 8px;
+}
+
+.resume-btn-outline:hover {
+    color: #242333;
+    background: #fff;
+    border-color: #fff;
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 767px) {
+
+    .resume-title {
+        letter-spacing: -1.5px;
+    }
+
+    .tech-section {
+        padding: 35px 20px;
+        border-radius: 15px;
+    }
+
+    .education-section {
+        padding-top: 60px;
+    }
+
+    .education-card {
+        padding: 22px;
+    }
+
+    .education-timeline {
+        padding-left: 25px;
+    }
+
+    .education-timeline::before {
+        left: 6px;
+    }
+
+    .education-item::before {
+        left: -25px;
+    }
+
+    .credential-card {
+        min-height: 220px;
+    }
+
+    .resume-cta {
+        padding: 45px 20px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .tech-category,
+    .education-card,
+    .credential-card,
+    .recognition-card {
+        transition: none;
+    }
+
+}

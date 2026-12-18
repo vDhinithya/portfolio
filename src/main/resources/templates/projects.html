@@ -6,13 +6,9 @@
     <meta name="description" content="" />
     <meta name="author" content="" />
     <meta name="google-site-verification" content="6N0LxKdlEtYluhNCAcJLsw_wL_wDWgKflnx5OaQk78k" />
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <meta name="description" content="" />
-    <meta name="author" content="" />
     <title>Personal - Start Bootstrap Theme</title>
     <!-- Favicon-->
-    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico" />
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.jpg" />
     <!-- Custom Google font-->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,71 +17,330 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
     <!-- Core theme CSS (includes Bootstrap)-->
     <link href="assets/css/styles.css" rel="stylesheet" />
+    <link href="assets/css/projects.css" rel="stylesheet"/>
 </head>
     <body class="d-flex flex-column h-100 bg-light">
         <main class="flex-shrink-0">
             <!-- Navigation-->
             <div th:insert="menu :: menu"></div>
-            <!-- Projects Section-->
-            <section class="py-5">
-                <div class="container px-5 mb-5">
-                    <div class="text-center mb-5">
-                        <h1 class="display-5 fw-bolder mb-0"><span class="text-gradient d-inline">Projects</span></h1>
-                    </div>
-                    <div class="row gx-5 justify-content-center">
-                        <div class="col-lg-11 col-xl-9 col-xxl-8">
-                            <!-- Project Card 1-->
-                            <div class="card overflow-hidden shadow rounded-4 border-0 mb-5">
-                                <div class="card-body p-0">
-                                    <img class="img-fluid" src="assets/images/prj-1.png" alt="Job Portal" />
-                                    <div class="d-flex align-items-center">
-                                        <div class="p-5">
-                                            <h2 class="fw-bolder">Job For Real - Job Portal</h2>
-                                            <p>Full-stack application for jobseekers and recruiters. Features include job listings, profile management, application tracking. Built with Spring Boot and MongoDB.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Project Card 2-->
-                            <div class="card overflow-hidden shadow rounded-4 border-0 mb-5">
-                                <div class="card-body p-0">
-                                    <div class="d-flex align-items-center">
-                                        <div class="p-5">
-                                            <h2 class="fw-bolder">Journal Application</h2>
-                                            <p>Designed and developed a secure, scalable backend for a web-based journal app using Java, Spring Boot, and MongoDB; implemented RESTful APIs for user authentication and CRUD operations, enabling user-specific data access.</p>
-                                        </div>
-                                        <img class="img-fluid" src="https://dummyimage.com/300x400/343a40/6c757d" alt="Journal App" />
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Project Card: Link Shortener -->
-                            <div class="card overflow-hidden shadow rounded-4 border-0 mb-5">
-                                <div class="card-body p-0">
-                                    <img class="img-fluid" src="assets/images/prj-2.png" alt="Link Shortener" />
-                                    <div class="d-flex align-items-center">
-                                        <div class="p-5">
-                                            <h2 class="fw-bolder">Link Shortener Service</h2>
-                                            <p>A lightweight Spring Boot application to shorten long URLs with unique codes and redirection. Includes RESTful endpoints, validation, and analytics-ready design. Inspired by Bitly.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- Project Card: Portfolio Website -->
-                            <div class="card overflow-hidden shadow rounded-4 border-0 mb-5">
-                                <div class="card-body p-0">
-                                    <img class="img-fluid" src="assets/images/prj-3.png" alt="Portfolio Website" />
-                                    <div class="d-flex align-items-center">
-                                        <div class="p-5">
-                                            <h2 class="fw-bolder">Personal Portfolio Website</h2>
-                                            <p>A responsive and dynamic portfolio website built using Spring Boot. Features project showcases, resume link, and contact form. Cleanly structured with Bootstrap and Thymeleaf to highlight skills and experience.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
+
+
+            <section class="projects-section py-5" id="projects">
+                <div class="container px-4 px-lg-5">
+
+                    <div class="projects-intro mb-5">
+                        <span class="projects-eyebrow">SELECTED WORK · 2024 — 2026</span>
+                        <h1 class="projects-heading">Things I've <span>built.</span></h1>
+                        <p class="projects-lead">
+                            A collection of systems, applications and experiments I've worked on —
+                            from distributed backend infrastructure to interactive experiences.
+                        </p>
+                        <div class="projects-intro-meta">
+                            <span><i class="bi bi-code-slash"></i> 9 projects</span>
+                            <span><i class="bi bi-braces"></i> Backend · Full-stack · Data · Games</span>
                         </div>
                     </div>
+
+                    <!-- FEATURED PROJECTS -->
+                    <div class="projects-group-heading">
+                        <div>
+                            <span class="projects-kicker">01 / THE DEEP DIVES</span>
+                            <h2>Featured projects</h2>
+                        </div>
+                        <span class="projects-group-note">A closer look at selected work</span>
+                    </div>
+
+                    <div class="row g-4 projects-featured-grid">
+
+                        <!-- DOCore -->
+                        <div class="col-12">
+                            <article class="project-card project-featured">
+                                <div class="project-cover cover-docore">
+                                    <div class="cover-topline">
+                                        <span class="cover-brand"><span class="cover-brand-dot"></span> DOCORE / OBSERVABILITY</span>
+                                        <span class="cover-status">EVENT-DRIVEN PIPELINE</span>
+                                    </div>
+                                    <div class="docore-visual">
+                                        <div class="docore-node node-services"><i class="bi bi-boxes"></i><span>Services</span></div>
+                                        <div class="docore-connector"><span></span></div>
+                                        <div class="docore-node node-kafka"><i class="bi bi-arrow-left-right"></i><span>Kafka</span></div>
+                                        <div class="docore-connector"><span></span></div>
+                                        <div class="docore-storage">
+                                            <div><i class="bi bi-database"></i><span>Elasticsearch</span></div>
+                                            <div><i class="bi bi-activity"></i><span>Zipkin</span></div>
+                                            <div><i class="bi bi-bar-chart-line"></i><span>Kibana</span></div>
+                                        </div>
+                                    </div>
+                                    <div class="cover-caption">CENTRALIZED LOGGING · DISTRIBUTED TRACING · RESILIENCE</div>
+                                </div>
+                                <div class="project-content">
+                                    <div class="project-meta-line">
+                                        <span class="project-number">01</span>
+                                        <span class="project-type">BACKEND / DISTRIBUTED SYSTEMS</span>
+                                    </div>
+                                    <div class="project-content-main">
+                                        <div>
+                                            <h3>DOCore <span class="project-subtitle">— Distributed Observability Core</span></h3>
+                                            <p>
+                                                An event-driven log aggregation platform that decouples log generation
+                                                from storage. Kafka buffers structured logs while consumer services
+                                                index them in Elasticsearch, with Zipkin tracing and a dead-letter path
+                                                for failed events.
+                                            </p>
+                                            <div class="project-tags">
+                                                <span>Java 21</span><span>Spring Boot</span><span>Apache Kafka</span>
+                                                <span>Elasticsearch</span><span>Zipkin</span><span>Docker</span>
+                                            </div>
+                                        </div>
+                                        <div class="project-actions">
+                                            <a href="https://github.com/vDhinithya/DOCore" target="_blank" rel="noopener noreferrer" class="project-link">
+                                                Source code <i class="bi bi-arrow-up-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- ALUMNI CONNECT -->
+                        <div class="col-lg-6">
+                            <article class="project-card project-featured h-100">
+                                <div class="project-cover cover-alumni">
+                                    <div class="cover-topline">
+                                        <span class="cover-brand">ALUMNI CONNECT</span>
+                                        <span class="cover-window-dots"><b></b><b></b><b></b></span>
+                                    </div>
+                                    <div class="alumni-preview">
+                                        <div class="alumni-sidebar">
+                                            <span class="alumni-mark">a.</span>
+                                            <i class="bi bi-grid"></i><i class="bi bi-people"></i>
+                                            <i class="bi bi-mortarboard"></i><i class="bi bi-graph-up"></i>
+                                        </div>
+                                        <div class="alumni-main">
+                                            <div class="alumni-welcome">Institution overview <span>● Live overview</span></div>
+                                            <div class="alumni-stats">
+                                                <div><small>Alumni</small><strong>Directory</strong><i class="bi bi-people"></i></div>
+                                                <div><small>Placements</small><strong>Analytics</strong><i class="bi bi-graph-up-arrow"></i></div>
+                                                <div><small>Mentorships</small><strong>Requests</strong><i class="bi bi-person-hearts"></i></div>
+                                            </div>
+                                            <div class="alumni-chart">
+                                                <span>Placement trends</span>
+                                                <div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="cover-caption">PEOPLE · MENTORSHIP · PLACEMENT ANALYTICS</div>
+                                </div>
+                                <div class="project-content">
+                                    <div class="project-meta-line"><span class="project-number">02</span><span class="project-type">FULL-STACK / INSTITUTIONAL PLATFORM</span></div>
+                                    <h3>Alumni Connect</h3>
+                                    <p>
+                                        An alumni and institutional analytics platform with role-based onboarding,
+                                        searchable alumni profiles, mentorship request workflows and placement
+                                        statistics for departments and graduating batches.
+                                    </p>
+                                    <div class="project-tags">
+                                        <span>Java 21</span><span>Spring Boot</span><span>Thymeleaf</span><span>MySQL</span><span>Chart.js</span>
+                                    </div>
+                                    <a href="https://github.com/vDhinithya/alumni-management" target="_blank" rel="noopener noreferrer" class="project-link">
+                                        Source code <i class="bi bi-arrow-up-right"></i>
+                                    </a>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- OLAP -->
+                        <div class="col-lg-6">
+                            <article class="project-card project-featured h-100">
+                                <div class="project-cover cover-olap">
+                                    <div class="cover-topline">
+                                        <span class="cover-brand">OLAP / DATA WAREHOUSE</span>
+                                        <span class="cover-window-dots"><b></b><b></b><b></b></span>
+                                    </div>
+                                    <div class="olap-preview">
+                                        <div class="olap-title">Restaurant intelligence <span>DATA OVERVIEW</span></div>
+                                        <div class="olap-metrics">
+                                            <div><small>Analysis</small><strong>Orders</strong></div>
+                                            <div><small>Dimensions</small><strong>Location</strong></div>
+                                        </div>
+                                        <div class="olap-graph">
+                                            <div class="olap-y-axis"><span>100</span><span>50</span><span>0</span></div>
+                                            <div class="olap-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                                        </div>
+                                        <div class="olap-filters"><span>ROLL-UP</span><span>SLICE & DICE</span><span>DRILL-DOWN</span></div>
+                                    </div>
+                                    <div class="cover-caption">ETL PIPELINE · STAR SCHEMA · ANALYTICAL QUERIES</div>
+                                </div>
+                                <div class="project-content">
+                                    <div class="project-meta-line"><span class="project-number">03</span><span class="project-type">DATA ENGINEERING / ANALYTICS</span></div>
+                                    <h3>Zomato OLAP Warehouse</h3>
+                                    <p>
+                                        An end-to-end data warehouse that transforms restaurant data through an ETL
+                                        pipeline and organizes it for multidimensional analysis using a Star Schema
+                                        and OLAP operations.
+                                    </p>
+                                    <div class="project-tags">
+                                        <span>Java</span><span>Spring Boot</span><span>JPA</span><span>MySQL</span><span>Thymeleaf</span><span>Chart.js</span>
+                                    </div>
+                                    <a href="https://github.com/vDhinithya/olap-warehouse" target="_blank" rel="noopener noreferrer" class="project-link">
+                                        Source code <i class="bi bi-arrow-up-right"></i>
+                                    </a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- MORE PROJECTS -->
+                    <div class="projects-group-heading projects-more-heading">
+                        <div>
+                            <span class="projects-kicker">02 / MORE EXPERIMENTS</span>
+                            <h2>Other things I've built</h2>
+                        </div>
+                        <span class="projects-group-note">Different problems, different tools</span>
+                    </div>
+
+                    <div class="row g-4 projects-grid">
+
+                        <!-- COMMIT QUEST -->
+                        <div class="col-md-6 col-xl-4">
+                            <article class="project-card project-small h-100">
+                                <div class="project-cover cover-commit">
+                                    <div class="terminal-window">
+                                        <div class="terminal-bar"><span></span><span></span><span></span><b>commit-quest</b></div>
+                                        <div class="terminal-body">
+                                            <p><em>player@quest</em>:~$ git status</p>
+                                            <p class="terminal-green">On branch feature/level-up</p>
+                                            <p>Changes to be committed:</p>
+                                            <p class="terminal-blue">  new level unlocked</p>
+                                            <p><em>player@quest</em>:~$ <i class="terminal-cursor"></i></p>
+                                        </div>
+                                    </div>
+                                    <div class="pixel-stars">✦　·　✧　·　✦</div>
+                                </div>
+                                <div class="project-content">
+                                    <div class="project-meta-line"><span class="project-number">04</span><span class="project-type">GAME / MULTIMEDIA</span></div>
+                                    <h3>Commit Quest</h3>
+                                    <p>A retro 2D platformer that makes learning Git interactive through game challenges, a simulated Git command terminal and synthesized 8-bit audio.</p>
+                                    <div class="project-tags"><span>Phaser 3</span><span>JavaScript</span><span>HTML5 Canvas</span><span>Web Audio API</span></div>
+                                    <a href="https://github.com/vDhinithya/commit-quest" target="_blank" rel="noopener noreferrer" class="project-link">Source code <i class="bi bi-arrow-up-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- FIT PILOT -->
+                        <div class="col-md-6 col-xl-4">
+                            <article class="project-card project-small h-100">
+                                <div class="project-cover cover-fit">
+                                    <div class="fit-orbit orbit-one"></div><div class="fit-orbit orbit-two"></div>
+                                    <div class="fit-core"><i class="bi bi-heart-pulse"></i><strong>FIT<br>PILOT</strong><small>HEALTH SYSTEM</small></div>
+                                    <span class="fit-node fit-node-one">USER</span><span class="fit-node fit-node-two">ACTIVITY</span><span class="fit-node fit-node-three">AI</span>
+                                </div>
+                                <div class="project-content">
+                                    <div class="project-meta-line"><span class="project-number">05</span><span class="project-type">BACKEND / MICROSERVICES</span></div>
+                                    <h3>Fit-Pilot</h3>
+                                    <p>A microservices-based fitness platform with independently deployed services, service discovery, API Gateway routing, asynchronous messaging and AI-generated fitness insights.</p>
+                                    <div class="project-tags"><span>Spring Boot</span><span>RabbitMQ</span><span>Keycloak</span><span>Gemini API</span><span>Eureka</span></div>
+                                    <a href="https://github.com/vDhinithya/Fit-Pilot" target="_blank" rel="noopener noreferrer" class="project-link">Source code <i class="bi bi-arrow-up-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- JOB FOR REAL -->
+                        <div class="col-md-6 col-xl-4">
+                            <article class="project-card project-small h-100">
+                                <div class="project-cover cover-jobs">
+                                    <div class="jobs-browser">
+                                        <div class="jobs-browser-top"><span></span><span></span><span></span><small>jobforreal.app</small></div>
+                                        <div class="jobs-browser-body">
+                                            <small>YOUR NEXT CHAPTER STARTS HERE</small>
+                                            <strong>Find work<br>that moves you.</strong>
+                                            <div class="jobs-search"><span>Search roles, skills...</span><i class="bi bi-search"></i></div>
+                                            <div class="jobs-chips"><span>Backend</span><span>Java</span><span>Remote</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="project-content">
+                                    <div class="project-meta-line"><span class="project-number">06</span><span class="project-type">BACKEND / FULL-STACK</span></div>
+                                    <h3>Job For Real</h3>
+                                    <p>A job portal backend for candidates and employers, supporting profile management, job listings, applications, status tracking and JWT-based authentication.</p>
+                                    <div class="project-tags"><span>Java</span><span>Spring Boot</span><span>MongoDB</span><span>JWT</span><span>Docker</span></div>
+                                    <a href="https://github.com/vDhinithya/JobforReal" target="_blank" rel="noopener noreferrer" class="project-link">Source code <i class="bi bi-arrow-up-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- LINKLYTICS -->
+                        <div class="col-md-6 col-xl-4">
+                            <article class="project-card project-small h-100">
+                                <div class="project-cover cover-link">
+                                    <div class="link-symbol"><i class="bi bi-link-45deg"></i></div>
+                                    <div class="link-url-box"><span>your-long-url.com/very/long/path</span><i class="bi bi-arrow-right"></i><strong>lnk.ly/abc123</strong></div>
+                                    <div class="link-mini-label">SHORTEN · SHARE · TRACK</div>
+                                </div>
+                                <div class="project-content">
+                                    <div class="project-meta-line"><span class="project-number">07</span><span class="project-type">BACKEND / WEB SERVICE</span></div>
+                                    <h3>Linklytics</h3>
+                                    <p>A URL shortening service built around unique short links, redirection and link analytics, with a focus on clean REST API design.</p>
+                                    <div class="project-tags"><span>Java</span><span>Spring Boot</span><span>REST APIs</span></div>
+                                    <!-- Replace this profile link with the exact Linklytics repository URL if it has a different name. -->
+                                    <a href="https://github.com/vDhinithya" target="_blank" rel="noopener noreferrer" class="project-link">GitHub profile <i class="bi bi-arrow-up-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- JOURNAL -->
+                        <div class="col-md-6 col-xl-4">
+                            <article class="project-card project-small h-100">
+                                <div class="project-cover cover-journal">
+                                    <div class="journal-paper">
+                                        <span>MY JOURNAL / PRIVATE SPACE</span>
+                                        <i class="bi bi-journal-richtext"></i>
+                                        <strong>Thoughts,<br>kept securely.</strong>
+                                        <small>Write · Reflect · Remember</small>
+                                    </div>
+                                    <div class="journal-lock"><i class="bi bi-shield-lock"></i></div>
+                                </div>
+                                <div class="project-content">
+                                    <div class="project-meta-line"><span class="project-number">08</span><span class="project-type">BACKEND / SECURITY</span></div>
+                                    <h3>Journal Application</h3>
+                                    <p>A secure journaling backend for managing personal entries, with authentication, role-based access and MongoDB persistence.</p>
+                                    <div class="project-tags"><span>Spring Boot</span><span>Spring Security</span><span>MongoDB</span><span>REST APIs</span></div>
+                                    <!-- Replace this profile link with the exact Journal repository URL if it has a different name. -->
+                                    <a href="https://github.com/vDhinithya" target="_blank" rel="noopener noreferrer" class="project-link">GitHub profile <i class="bi bi-arrow-up-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- PORTFOLIO -->
+                        <div class="col-md-6 col-xl-4">
+                            <article class="project-card project-small h-100">
+                                <div class="project-cover cover-portfolio">
+                                    <div class="portfolio-window">
+                                        <div class="portfolio-window-bar"><span></span><span></span><span></span></div>
+                                        <div class="portfolio-window-content"><small>HELLO, I'M DHINITHYA</small><strong>Building thoughtful<br><i>software solutions.</i></strong><span class="portfolio-window-button">Explore my work ↗</span></div>
+                                    </div>
+                                </div>
+                                <div class="project-content">
+                                    <div class="project-meta-line"><span class="project-number">09</span><span class="project-type">PERSONAL / WEB DEVELOPMENT</span></div>
+                                    <h3>Personal Portfolio</h3>
+                                    <p>A responsive portfolio website built to present my projects, technical interests and development journey using server-side templates.</p>
+                                    <div class="project-tags"><span>Thymeleaf</span><span>Bootstrap</span><span>Java</span><span>Spring Boot</span></div>
+                                    <a href="https://github.com/vDhinithya/portfolio" target="_blank" rel="noopener noreferrer" class="project-link">Source code <i class="bi bi-arrow-up-right"></i></a>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="projects-footer">
+                        <span>Want to explore more?</span>
+                        <a href="https://github.com/vDhinithya" target="_blank" rel="noopener noreferrer">Browse my GitHub <i class="bi bi-arrow-up-right"></i></a>
+                    </div>
+
                 </div>
             </section>
+
+
+
             <!-- Call to action section-->
             <section class="py-5 bg-gradient-primary-to-secondary text-white">
                 <div class="container px-5 my-5">

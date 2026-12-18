@@ -11,10 +11,10 @@
  * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
  */
 :root {
-  --bs-blue: #1e30f3;
-  --bs-indigo: #6610f2;
-  --bs-purple: #6f42c1;
-  --bs-pink: #e21e80;
+  --bs-blue: #7652d6;
+  --bs-indigo: #513b91;
+  --bs-purple: #7652d6;
+  --bs-pink: #a13a9c;
   --bs-red: #dc3545;
   --bs-orange: #fd7e14;
   --bs-yellow: #ffc107;
@@ -34,8 +34,8 @@
   --bs-gray-700: #495057;
   --bs-gray-800: #343a40;
   --bs-gray-900: #212529;
-  --bs-primary: #1e30f3;
-  --bs-secondary: #e21e80;
+  --bs-primary: #7652d6;
+  --bs-secondary: #a13a9c;
   --bs-success: #198754;
   --bs-info: #0dcaf0;
   --bs-warning: #ffc107;
@@ -52,8 +52,8 @@
   --bs-dark-rgb: 33, 37, 41;
   --bs-white-rgb: 255, 255, 255;
   --bs-black-rgb: 0, 0, 0;
-  --bs-body-color-rgb: 33, 37, 41;
-  --bs-body-bg-rgb: 255, 255, 255;
+  --bs-body-color-rgb: 36, 35, 51;
+  --bs-body-bg-rgb: 248, 248, 252;
   --bs-font-sans-serif: "Plus Jakarta Sans";
   --bs-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
   --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
@@ -61,11 +61,11 @@
   --bs-body-font-size: 1rem;
   --bs-body-font-weight: 400;
   --bs-body-line-height: 1.5;
-  --bs-body-color: #212529;
-  --bs-body-bg: #fff;
+  --bs-body-color: #242333;
+  --bs-body-bg: #f8f8fc;
   --bs-border-width: 1px;
   --bs-border-style: solid;
-  --bs-border-color: #dee2e6;
+  --bs-border-color: #e5e3ed;
   --bs-border-color-translucent: rgba(0, 0, 0, 0.175);
   --bs-border-radius: 0.375rem;
   --bs-border-radius-sm: 0.25rem;
@@ -73,9 +73,9 @@
   --bs-border-radius-xl: 1rem;
   --bs-border-radius-2xl: 2rem;
   --bs-border-radius-pill: 50rem;
-  --bs-link-color: #1e30f3;
-  --bs-link-hover-color: #1826c2;
-  --bs-code-color: #e21e80;
+  --bs-link-color: #7652d6;
+  --bs-link-hover-color: #4f329e;
+  --bs-code-color: #a13a9c;
   --bs-highlight-bg: #fff3cd;
 }
 
@@ -2253,8 +2253,8 @@ textarea.form-control-lg {
   box-shadow: 0 0 0 0.25rem rgba(30, 48, 243, 0.25);
 }
 .form-check-input:checked {
-  background-color: #1e30f3;
-  border-color: #1e30f3;
+  background-color: #7652d6;
+  border-color: #7652d6;
 }
 .form-check-input:checked[type=checkbox] {
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
@@ -2263,8 +2263,8 @@ textarea.form-control-lg {
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='2' fill='%23fff'/%3e%3c/svg%3e");
 }
 .form-check-input[type=checkbox]:indeterminate {
-  background-color: #1e30f3;
-  border-color: #1e30f3;
+  background-color: #7652d6;
+  border-color: #7652d6;
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10h8'/%3e%3c/svg%3e");
 }
 .form-check-input:disabled {
@@ -2350,7 +2350,7 @@ textarea.form-control-lg {
   width: 1rem;
   height: 1rem;
   margin-top: -0.25rem;
-  background-color: #1e30f3;
+  background-color: #7652d6;
   border: 0;
   border-radius: 1rem;
   -webkit-transition: background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
@@ -2379,7 +2379,7 @@ textarea.form-control-lg {
 .form-range::-moz-range-thumb {
   width: 1rem;
   height: 1rem;
-  background-color: #1e30f3;
+  background-color: #7652d6;
   border: 0;
   border-radius: 1rem;
   -moz-transition: background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
@@ -2845,25 +2845,25 @@ textarea.form-control-lg {
 
 .btn-primary {
   --bs-btn-color: #fff;
-  --bs-btn-bg: #1e30f3;
-  --bs-btn-border-color: #1e30f3;
+  --bs-btn-bg: #7652d6;
+  --bs-btn-border-color: #7652d6;
   --bs-btn-hover-color: #fff;
   --bs-btn-hover-bg: #1a29cf;
-  --bs-btn-hover-border-color: #1826c2;
+  --bs-btn-hover-border-color: #5639b5;
   --bs-btn-focus-shadow-rgb: 64, 79, 245;
   --bs-btn-active-color: #fff;
-  --bs-btn-active-bg: #1826c2;
+  --bs-btn-active-bg: #5639b5;
   --bs-btn-active-border-color: #1724b6;
   --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
   --bs-btn-disabled-color: #fff;
-  --bs-btn-disabled-bg: #1e30f3;
-  --bs-btn-disabled-border-color: #1e30f3;
+  --bs-btn-disabled-bg: #7652d6;
+  --bs-btn-disabled-border-color: #7652d6;
 }
 
 .btn-secondary {
   --bs-btn-color: #000;
-  --bs-btn-bg: #e21e80;
-  --bs-btn-border-color: #e21e80;
+  --bs-btn-bg: #a13a9c;
+  --bs-btn-border-color: #a13a9c;
   --bs-btn-hover-color: #000;
   --bs-btn-hover-bg: #e64093;
   --bs-btn-hover-border-color: #e5358d;
@@ -2873,8 +2873,8 @@ textarea.form-control-lg {
   --bs-btn-active-border-color: #e5358d;
   --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
   --bs-btn-disabled-color: #000;
-  --bs-btn-disabled-bg: #e21e80;
-  --bs-btn-disabled-border-color: #e21e80;
+  --bs-btn-disabled-bg: #a13a9c;
+  --bs-btn-disabled-border-color: #a13a9c;
 }
 
 .btn-success {
@@ -2980,36 +2980,36 @@ textarea.form-control-lg {
 }
 
 .btn-outline-primary {
-  --bs-btn-color: #1e30f3;
-  --bs-btn-border-color: #1e30f3;
+  --bs-btn-color: #7652d6;
+  --bs-btn-border-color: #7652d6;
   --bs-btn-hover-color: #fff;
-  --bs-btn-hover-bg: #1e30f3;
-  --bs-btn-hover-border-color: #1e30f3;
+  --bs-btn-hover-bg: #7652d6;
+  --bs-btn-hover-border-color: #7652d6;
   --bs-btn-focus-shadow-rgb: 30, 48, 243;
   --bs-btn-active-color: #fff;
-  --bs-btn-active-bg: #1e30f3;
-  --bs-btn-active-border-color: #1e30f3;
+  --bs-btn-active-bg: #7652d6;
+  --bs-btn-active-border-color: #7652d6;
   --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
-  --bs-btn-disabled-color: #1e30f3;
+  --bs-btn-disabled-color: #7652d6;
   --bs-btn-disabled-bg: transparent;
-  --bs-btn-disabled-border-color: #1e30f3;
+  --bs-btn-disabled-border-color: #7652d6;
   --bs-gradient: none;
 }
 
 .btn-outline-secondary {
-  --bs-btn-color: #e21e80;
-  --bs-btn-border-color: #e21e80;
+  --bs-btn-color: #a13a9c;
+  --bs-btn-border-color: #a13a9c;
   --bs-btn-hover-color: #000;
-  --bs-btn-hover-bg: #e21e80;
-  --bs-btn-hover-border-color: #e21e80;
+  --bs-btn-hover-bg: #a13a9c;
+  --bs-btn-hover-border-color: #a13a9c;
   --bs-btn-focus-shadow-rgb: 226, 30, 128;
   --bs-btn-active-color: #000;
-  --bs-btn-active-bg: #e21e80;
-  --bs-btn-active-border-color: #e21e80;
+  --bs-btn-active-bg: #a13a9c;
+  --bs-btn-active-border-color: #a13a9c;
   --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
-  --bs-btn-disabled-color: #e21e80;
+  --bs-btn-disabled-color: #a13a9c;
   --bs-btn-disabled-bg: transparent;
-  --bs-btn-disabled-border-color: #e21e80;
+  --bs-btn-disabled-border-color: #a13a9c;
   --bs-gradient: none;
 }
 
@@ -3234,7 +3234,7 @@ textarea.form-control-lg {
   --bs-dropdown-link-hover-color: #1e2125;
   --bs-dropdown-link-hover-bg: #e9ecef;
   --bs-dropdown-link-active-color: #fff;
-  --bs-dropdown-link-active-bg: #1e30f3;
+  --bs-dropdown-link-active-bg: #7652d6;
   --bs-dropdown-link-disabled-color: #adb5bd;
   --bs-dropdown-item-padding-x: 1rem;
   --bs-dropdown-item-padding-y: 0.25rem;
@@ -3499,7 +3499,7 @@ textarea.form-control-lg {
   --bs-dropdown-divider-bg: var(--bs-border-color-translucent);
   --bs-dropdown-link-hover-bg: rgba(255, 255, 255, 0.15);
   --bs-dropdown-link-active-color: #fff;
-  --bs-dropdown-link-active-bg: #1e30f3;
+  --bs-dropdown-link-active-bg: #7652d6;
   --bs-dropdown-link-disabled-color: #adb5bd;
   --bs-dropdown-header-color: #adb5bd;
 }
@@ -3682,7 +3682,7 @@ textarea.form-control-lg {
 .nav-pills {
   --bs-nav-pills-border-radius: 0.375rem;
   --bs-nav-pills-link-active-color: #fff;
-  --bs-nav-pills-link-active-bg: #1e30f3;
+  --bs-nav-pills-link-active-bg: #7652d6;
 }
 .nav-pills .nav-link {
   background: none;
@@ -4513,8 +4513,8 @@ textarea.form-control-lg {
   --bs-pagination-focus-bg: #e9ecef;
   --bs-pagination-focus-box-shadow: 0 0 0 0.25rem rgba(30, 48, 243, 0.25);
   --bs-pagination-active-color: #fff;
-  --bs-pagination-active-bg: #1e30f3;
-  --bs-pagination-active-border-color: #1e30f3;
+  --bs-pagination-active-bg: #7652d6;
+  --bs-pagination-active-border-color: #7652d6;
   --bs-pagination-disabled-color: #6c757d;
   --bs-pagination-disabled-bg: #fff;
   --bs-pagination-disabled-border-color: #dee2e6;
@@ -4739,7 +4739,7 @@ textarea.form-control-lg {
   --bs-progress-border-radius: 0.375rem;
   --bs-progress-box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.075);
   --bs-progress-bar-color: #fff;
-  --bs-progress-bar-bg: #1e30f3;
+  --bs-progress-bar-bg: #7652d6;
   --bs-progress-bar-transition: width 0.6s ease;
   display: flex;
   height: var(--bs-progress-height);
@@ -4796,8 +4796,8 @@ textarea.form-control-lg {
   --bs-list-group-disabled-color: #6c757d;
   --bs-list-group-disabled-bg: #fff;
   --bs-list-group-active-color: #fff;
-  --bs-list-group-active-bg: #1e30f3;
-  --bs-list-group-active-border-color: #1e30f3;
+  --bs-list-group-active-bg: #7652d6;
+  --bs-list-group-active-border-color: #7652d6;
   display: flex;
   flex-direction: column;
   padding-left: 0;
@@ -6695,14 +6695,14 @@ textarea.form-control-lg {
 }
 
 .link-primary {
-  color: #1e30f3 !important;
+  color: #7652d6 !important;
 }
 .link-primary:hover, .link-primary:focus {
-  color: #1826c2 !important;
+  color: #5639b5 !important;
 }
 
 .link-secondary {
-  color: #e21e80 !important;
+  color: #a13a9c !important;
 }
 .link-secondary:hover, .link-secondary:focus {
   color: #e84b99 !important;
@@ -11555,12 +11555,14 @@ html {
 }
 
 .bg-gradient-primary-to-secondary {
-  background: #1e30f3;
-  background: linear-gradient(135deg, #1e30f3 0%, #e21e80 100%);
+  background: #211b35;
+  background:
+    radial-gradient(ellipse at 78% 18%, rgba(118, 82, 214, .24) 0%, rgba(118, 82, 214, 0) 48%),
+    linear-gradient(125deg, #171627 0%, #28203f 56%, #3b2b63 100%);
 }
 
 .text-gradient {
-  background: -webkit-linear-gradient(315deg, #1e30f3 0%, #e21e80 100%);
+  background: -webkit-linear-gradient(315deg, #513b91 0%, #7652d6 55%, #a13a9c 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -11611,7 +11613,7 @@ html {
   top: 6.05vw;
 }
 .profile .dots-2 svg {
-  fill: #1e30f3;
+  fill: #7652d6;
 }
 .profile .dots-3 {
   position: absolute;
@@ -11629,7 +11631,7 @@ html {
   bottom: 4vw;
 }
 .profile .dots-4 svg {
-  fill: #1e30f3;
+  fill: #7652d6;
 }
 
 @media (min-width: 576px) {
@@ -11732,6 +11734,31 @@ html {
     left: -2vw;
   }
 }
+.profile-container {
+    width: 250px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: visible; /* Allows the zoom to be seen */
+}
+
+.soft-edge-profile {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+
+    /* You MUST have both lines below for the blur to work in all browsers */
+    -webkit-mask-image: radial-gradient(circle, black 60%, transparent 100%);
+    mask-image: radial-gradient(circle, black 60%, transparent 100%);
+
+    transition: transform 0.4s ease-out;
+}
+
+.profile-container:hover .soft-edge-profile {
+    transform: scale(1.1);
+}
 /* 1. Add a class to the container or use the existing structure */
 .profile-img-container {
     overflow: hidden; /* Ensures the image doesn't spill out when zooming */
@@ -11778,3 +11805,465 @@ html {
      border: 4px transparent; /* Invisible border to start */
      transition: all 0.3s ease-in-out;
  }
+
+/* Project Card Hover & Lift */
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 1rem 3rem rgba(0,0,0,.15)!important;
+}
+
+/* Clickable Header Area */
+.project-header {
+    cursor: pointer;
+}
+
+/* Rotating Arrow for Unfolding Effect */
+.expand-icon {
+    transition: transform 0.3s ease;
+}
+/* When the collapse is open, the button does NOT have the 'collapsed' class */
+.project-header:not(.collapsed) .expand-icon {
+    transform: rotate(180deg);
+}
+
+
+
+/* ==========================================================
+   DOCore-inspired portfolio theme — 60 / 30 / 10
+   60% light canvas and white content surfaces
+   30% deep charcoal / plum for visual weight and dark sections
+   10% saturated violet + restrained plum-magenta accents
+
+   This is a colour-only layer. Existing layout, component
+   structure, dimensions, spacing and responsive rules remain.
+   ========================================================== */
+
+:root {
+  --portfolio-canvas: #f8f8fc;
+  --portfolio-white: #ffffff;
+  --portfolio-ink: #242333;
+  --portfolio-muted: #777687;
+  --portfolio-border: #e5e3ed;
+
+  --portfolio-dark: #171627;
+  --portfolio-dark-2: #28203f;
+  --portfolio-dark-3: #3b2b63;
+
+  --portfolio-violet: #7652d6;
+  --portfolio-violet-hover: #5639b5;
+  --portfolio-plum: #a13a9c;
+  --portfolio-lavender: #b8a4ff;
+
+  --bs-primary: var(--portfolio-violet);
+  --bs-primary-rgb: 118, 82, 214;
+  --bs-secondary: var(--portfolio-plum);
+  --bs-secondary-rgb: 161, 58, 156;
+  --bs-body-color: var(--portfolio-ink);
+  --bs-body-color-rgb: 36, 35, 51;
+  --bs-body-bg: var(--portfolio-canvas);
+  --bs-body-bg-rgb: 248, 248, 252;
+  --bs-border-color: var(--portfolio-border);
+  --bs-link-color: var(--portfolio-violet);
+  --bs-link-hover-color: var(--portfolio-violet-hover);
+  --bs-code-color: var(--portfolio-plum);
+  --bs-focus-ring-color: rgba(118, 82, 214, .28);
+}
+
+html,
+body {
+  background-color: var(--portfolio-canvas);
+  color: var(--portfolio-ink);
+}
+
+::selection {
+  color: #fff;
+  background: var(--portfolio-violet);
+}
+
+:focus-visible {
+  outline: 3px solid rgba(118, 82, 214, .5);
+  outline-offset: 3px;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+  color: var(--portfolio-ink);
+}
+
+a {
+  color: var(--portfolio-violet);
+}
+
+a:hover {
+  color: var(--portfolio-violet-hover);
+}
+
+/* Keep light surfaces dominant. */
+.bg-light {
+  background-color: var(--portfolio-canvas) !important;
+}
+
+.bg-white {
+  background-color: var(--portfolio-white) !important;
+}
+
+/* Deep DOCore surfaces: use for dark sections, footer and feature panels. */
+.bg-dark {
+  background-color: var(--portfolio-dark) !important;
+  color: #f4f1ff !important;
+}
+
+.bg-dark h1,
+.bg-dark h2,
+.bg-dark h3,
+.bg-dark h4,
+.bg-dark h5,
+.bg-dark h6,
+.bg-dark p,
+.bg-dark .text-dark {
+  color: #f4f1ff !important;
+}
+
+footer,
+.footer {
+  background: linear-gradient(125deg, #171627 0%, #28203f 58%, #3b2b63 100%);
+  color: rgba(244, 241, 255, .78);
+}
+
+footer h1,
+footer h2,
+footer h3,
+footer h4,
+footer h5,
+footer h6,
+.footer h1,
+.footer h2,
+.footer h3,
+.footer h4,
+.footer h5,
+.footer h6 {
+  color: #fff;
+}
+
+footer a,
+.footer a {
+  color: var(--portfolio-lavender);
+}
+
+footer a:hover,
+.footer a:hover {
+  color: #fff;
+}
+
+/* The signature gradient is intentionally DARK, not pale lavender.
+   This restores a strong gradient behind the profile image. */
+.bg-gradient-primary-to-secondary {
+  background: #211b35 !important;
+  background:
+    radial-gradient(ellipse at 78% 18%, rgba(118, 82, 214, .24) 0%, rgba(118, 82, 214, 0) 48%),
+    linear-gradient(125deg, #171627 0%, #28203f 56%, #3b2b63 100%) !important;
+}
+
+/* Multi-tone text accent, used sparingly for headings/highlights. */
+.text-gradient {
+  background: linear-gradient(110deg, #513b91 0%, #7652d6 58%, #a13a9c 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+/* Project artwork / architecture diagrams can use these existing-friendly hooks. */
+.project-visual,
+.project-artwork,
+.project-preview,
+.project-showcase {
+  color: #f4f1ff;
+  background:
+    radial-gradient(ellipse at 82% 16%, rgba(118, 82, 214, .25) 0%, transparent 48%),
+    linear-gradient(125deg, #171627 0%, #28203f 56%, #3b2b63 100%);
+  border: 1px solid rgba(184, 164, 255, .16);
+}
+
+/* Profile decorative dots: high contrast on the dark gradient panel. */
+.profile .dots-2 svg,
+.profile .dots-4 svg {
+  fill: var(--portfolio-lavender);
+}
+
+/* Navigation stays clean and light, with a restrained violet active state. */
+.navbar {
+  --bs-navbar-color: #625f70;
+  --bs-navbar-hover-color: var(--portfolio-violet);
+  --bs-navbar-active-color: var(--portfolio-violet);
+  --bs-navbar-brand-color: var(--portfolio-ink);
+  --bs-navbar-brand-hover-color: var(--portfolio-violet);
+  background-color: rgba(255, 255, 255, .96);
+  border-bottom: 1px solid var(--portfolio-border);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus,
+.navbar .nav-link.active {
+  color: var(--portfolio-violet);
+}
+
+/* Primary and secondary buttons: saturated accents, not pastel fills. */
+.btn-primary {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--portfolio-violet);
+  --bs-btn-border-color: var(--portfolio-violet);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--portfolio-violet-hover);
+  --bs-btn-hover-border-color: var(--portfolio-violet-hover);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #482c9c;
+  --bs-btn-active-border-color: #482c9c;
+  --bs-btn-focus-shadow-rgb: 118, 82, 214;
+}
+
+.btn-secondary {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--portfolio-plum);
+  --bs-btn-border-color: var(--portfolio-plum);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #843080;
+  --bs-btn-hover-border-color: #843080;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #70266c;
+  --bs-btn-active-border-color: #70266c;
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--portfolio-violet);
+  --bs-btn-border-color: var(--portfolio-violet);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--portfolio-violet);
+  --bs-btn-hover-border-color: var(--portfolio-violet);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--portfolio-violet-hover);
+  --bs-btn-active-border-color: var(--portfolio-violet-hover);
+}
+
+.text-primary,
+.link-primary {
+  color: var(--portfolio-violet) !important;
+}
+
+.text-secondary {
+  color: var(--portfolio-plum) !important;
+}
+
+.bg-primary {
+  background-color: var(--portfolio-violet) !important;
+}
+
+.bg-secondary {
+  background-color: var(--portfolio-plum) !important;
+}
+
+/* Cards remain white; dark colour is reserved for featured visual panels. */
+.card {
+  --bs-card-bg: #fff;
+  --bs-card-color: var(--portfolio-ink);
+  --bs-card-border-color: var(--portfolio-border);
+  box-shadow: 0 8px 26px rgba(23, 22, 39, .055);
+}
+
+.card-header,
+.card-footer {
+  background-color: #f2f0f8;
+  border-color: var(--portfolio-border);
+}
+
+/* Form controls */
+.form-control,
+.form-select {
+  color: var(--portfolio-ink);
+  background-color: #fff;
+  border-color: #dcd8e8;
+}
+
+.form-control:focus,
+.form-select:focus {
+  color: var(--portfolio-ink);
+  border-color: var(--portfolio-violet);
+  box-shadow: 0 0 0 .25rem rgba(118, 82, 214, .16);
+}
+
+.form-check-input:checked {
+  background-color: var(--portfolio-violet);
+  border-color: var(--portfolio-violet);
+}
+
+/* Interactive Bootstrap components */
+.dropdown-menu {
+  --bs-dropdown-link-hover-color: var(--portfolio-violet-hover);
+  --bs-dropdown-link-hover-bg: #f0ecfa;
+  --bs-dropdown-link-active-bg: var(--portfolio-violet);
+  box-shadow: 0 12px 28px rgba(23, 22, 39, .12);
+}
+
+.nav-pills {
+  --bs-nav-pills-link-active-bg: var(--portfolio-violet);
+}
+
+.page-link {
+  color: var(--portfolio-violet);
+}
+
+.page-link.active,
+.active > .page-link {
+  background-color: var(--portfolio-violet);
+  border-color: var(--portfolio-violet);
+}
+
+.accordion {
+  --bs-accordion-active-color: var(--portfolio-violet-hover);
+  --bs-accordion-active-bg: #f0ecfa;
+  --bs-accordion-btn-focus-border-color: var(--portfolio-violet);
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 .25rem rgba(118, 82, 214, .16);
+}
+
+.progress {
+  --bs-progress-bg: #e9e5f2;
+  --bs-progress-bar-bg: var(--portfolio-violet);
+}
+
+.list-group {
+  --bs-list-group-active-bg: var(--portfolio-violet);
+  --bs-list-group-active-border-color: var(--portfolio-violet);
+}
+
+.table {
+  --bs-table-striped-bg: #f3f1f8;
+  --bs-table-hover-bg: #efebf8;
+}
+
+/* Reduced-motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+/* Project CTA section – force white heading */
+.bg-gradient-primary-to-secondary h2 {
+    color: #ffffff !important;
+}
+
+/* =========================================
+   PORTFOLIO — ABSTRACT BACKGROUND SYSTEM
+   ========================================= */
+
+:root {
+    --pattern-violet: 128, 100, 184;
+    --pattern-plum: 48, 43, 56;
+}
+
+/* Common base */
+
+.portfolio-bg {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background-color: #f7f6f4;
+}
+
+/* Keep actual content above background decoration */
+
+.portfolio-bg > * {
+    position: relative;
+    z-index: 1;
+}
+
+
+        0 0 0 35px rgba(var(--pattern-violet), 0.025),
+        0 0 0 75px rgba(var(--pattern-violet), 0.02);
+}
+
+.portfolio-bg-circles::after {
+    width: 220px;
+    height: 220px;
+    bottom: -130px;
+    left: -70px;
+    box-shadow:
+        0 0 0 30px rgba(var(--pattern-violet), 0.025),
+        0 0 0 60px rgba(var(--pattern-violet), 0.02);
+}
+
+/* =========================================
+   5. NETWORK / CONNECTION PATTERN
+   Best for: Backend and distributed systems
+   ========================================= */
+
+.portfolio-bg-network {
+    background-image:
+        radial-gradient(
+            circle,
+            rgba(var(--pattern-violet), 0.22) 2px,
+            transparent 2.5px
+        ),
+        linear-gradient(
+            30deg,
+            transparent 49.7%,
+            rgba(var(--pattern-violet), 0.07) 50%,
+            transparent 50.3%
+        ),
+        linear-gradient(
+            150deg,
+            transparent 49.7%,
+            rgba(var(--pattern-violet), 0.07) 50%,
+            transparent 50.3%
+        );
+    background-size:
+        75px 75px,
+        110px 110px,
+        110px 110px;
+}
+
+/* =========================================
+   6. MINIMAL GLOW
+   Best for: Section headings and CTA areas
+   ========================================= */
+
+.portfolio-bg-glow {
+    background-image:
+        radial-gradient(
+            ellipse at 50% 0%,
+            rgba(var(--pattern-violet), 0.10),
+            transparent 65%
+        );
+}
+
+/* =========================================
+   RESPONSIVE ADJUSTMENTS
+   ========================================= */
+
+@media (max-width: 768px) {
+    .portfolio-bg-circles::before {
+        width: 240px;
+        height: 240px;
+        right: -130px;
+    }
+
+    .portfolio-bg-circles::after {
+        width: 150px;
+        height: 150px;
+        left: -90px;
+    }
+
+    .portfolio-bg-grid {
+        background-size:
+            32px 32px,
+            32px 32px,
+            auto;
+    }
+}
